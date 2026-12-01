@@ -942,12 +942,18 @@ function publicItem(n) {
 
 // ───────────────────────── 실행 ─────────────────────────
 // 장중 갱신: 오늘 브리핑이 이미 있으면 지표만 새로 받아 바꿔 끼움 (뉴스·일정은 아침 것 유지)
-// 자정~아침 브리핑 전(미국장 시간)에는 오늘 파일이 없으므로 가장 최근 브리핑(latest)의 지표를 갱신
+// 자정~05시(미국장 시간)에는 오늘 파일이 없으므로 가장 최근 브리핑(latest)의 지표를 갱신
+// 05시가 지났는데 오늘 브리핑이 없으면(GitHub가 아침 예약 실행을 건너뛴 경우) 전체 수집으로 메움
 async function updateIndicatorsOnly(today) {
   let brief;
   try {
     brief = JSON.parse(await fs.readFile(path.join(DATA_DIR, `${today}.json`), "utf8"));
   } catch {
+    const kstHour = new Date(Date.now() + KST_OFFSET).getUTCHours();
+    if (kstHour >= 5) {
+      console.log(`[브리핑] ${today} 아침 브리핑이 없어 전체 수집으로 전환`);
+      return false;
+    }
     try {
       brief = JSON.parse(await fs.readFile(path.join(DATA_DIR, "latest.json"), "utf8"));
     } catch {
@@ -1048,6 +1054,8 @@ async function main() {
   await fs.writeFile(path.join(DATA_DIR, "index.json"), JSON.stringify({ dates: keep.map((f) => f.slice(0, 10)) }));
 
   console.log(`[브리핑] 저장 완료 → public/data/${today}.json`);
+  // Actions에 "전체 수집을 했다"고 알림 → 저장소 기록·일정 점검·재개발 알림을 이어서 실행
+  if (process.env.RUNNER_TEMP) await fs.writeFile(path.join(process.env.RUNNER_TEMP, "did_full"), today);
 }
 
 
