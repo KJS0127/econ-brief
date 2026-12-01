@@ -1,20 +1,27 @@
 # 아침 브리핑 생성 + 장중 지표 갱신 → GitHub Pages 배포
 # 저장소 Secrets(선택): ECOS_API_KEY — 없어도 동작함
 #
-# 시각은 모두 UTC (한국시간 = UTC + 9). GitHub 예약 실행은 몇 분~수십 분 늦어질 수 있음
-# (정각은 실행이 몰려 특히 늦음 → 아침 브리핑은 05:40에 걸어 늦어져도 7시 전에 끝나게 함).
-#   40 20 * * *       05:40 KST  아침 브리핑 전체 수집 (지표+뉴스+일정) → 저장소에 기록
-#   */30 0-6 * * 1-5  09:00~15:30 KST 30분마다  국내장 지표 갱신
-#   0 7 * * 1-5       16:00 KST  국내장 마감 값 갱신 → 저장소에 기록 (지난 날짜 보기용)
-#   0 14-20 * * 1-5   23:00~05:00 KST 1시간마다  미국장 지표 갱신
+# 시각은 모두 UTC (한국시간 = UTC + 9).
+# GitHub 예약 실행은 늦어지거나 아예 건너뛰기도 함 (2026-11월 실측: 하루 35번 예약 중 1~8번만 실행,
+# 12/1에는 아침 실행이 통째로 빠짐). 그래서
+#   - 정각·30분을 피해 7분, 13분처럼 붐비지 않는 시각에 예약하고
+#   - 아침 예비 실행을 여러 번 걸어 두며
+#   - 어느 실행이든 05시 이후인데 오늘 브리핑이 없으면 전체 수집으로 바꿔 메움 (collect.mjs)
+#   40 20 * * *           05:40 KST  아침 브리핑 전체 수집 (지표+뉴스+일정) → 저장소에 기록
+#   17,47 21 * * * 등      06:17~07:53 KST  아침 예비 실행 (브리핑이 이미 있으면 지표만 갱신)
+#   7,37 0-6 * * 1-5      09:07~15:37 KST 30분마다  국내장 지표 갱신
+#   4 7 * * 1-5           16:04 KST  국내장 마감 값 갱신 → 저장소에 기록 (지난 날짜 보기용)
+#   13 14-20 * * 1-5      23:13~05:13 KST 1시간마다  미국장 지표 갱신
 name: daily-brief
 
 on:
   schedule:
     - cron: "40 20 * * *"
-    - cron: "*/30 0-6 * * 1-5"
-    - cron: "0 7 * * 1-5"
-    - cron: "0 14-20 * * 1-5"
+    - cron: "17,47 21 * * *"
+    - cron: "23,53 22 * * *"
+    - cron: "7,37 0-6 * * 1-5"
+    - cron: "4 7 * * 1-5"
+    - cron: "13 14-20 * * 1-5"
   workflow_dispatch:
     inputs:
       mode:
@@ -40,7 +47,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     env:
       FULL: ${{ github.event.schedule == '40 20 * * *' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'full') }}
-      COMMIT: ${{ github.event.schedule == '40 20 * * *' || github.event.schedule == '0 7 * * 1-5' || github.event_name == 'workflow_dispatch' }}
+      COMMIT: ${{ github.event.schedule == '40 20 * * *' || github.event.schedule == '4 7 * * 1-5' || github.event_name == 'workflow_dispatch' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -54,15 +61,20 @@ jobs:
         run: |
           if [ "$FULL" = "true" ]; then
             node scripts/collect.mjs
+          else
+            # 오늘 아침 브리핑이 아직 없으면(예약 실행이 빠진 경우) 여기서 전체 수집으로 바뀜
+            node scripts/collect.mjs --indicators-only
+          fi
+          if [ -f "$RUNNER_TEMP/did_full" ]; then
+            echo "DID_FULL=true" >> "$GITHUB_ENV"
             # 금통위·FOMC 날짜를 공식 일정표와 비교 (다르면 마지막 단계에서 실패 처리 → GitHub가 메일로 알림)
             node scripts/check-events.mjs || echo "EVENTS_MISMATCH=1" >> "$GITHUB_ENV"
             # 울산 재개발 새 소식(새 구역 고시, 고시로 단계 변경, 기사 신호)이 있으면 마지막 단계에서 실패 처리 → 메일 알림
             node -e "const a=require('./public/data/redev-alerts.json');process.exit(a.alerts.length||a.districtFails.length?1:0)" || echo "REDEV_ALERT=1" >> "$GITHUB_ENV"
-          else
-            node scripts/collect.mjs --indicators-only
           fi
 
       # 장중 갱신은 저장소에 기록하지 않고 사이트에만 반영 (커밋이 하루 수십 개 쌓이지 않도록)
+      # 전체 수집을 한 실행은 꼭 기록 (안 그러면 다음 실행이 오늘 브리핑을 못 찾아 또 전체 수집)
       - name: 데이터 커밋 (지난 날짜 보기용)
         if: env.COMMIT == 'true'
         run: |
