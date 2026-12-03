@@ -12,6 +12,8 @@
 #   7,37 0-6 * * 1-5      09:07~15:37 KST 30분마다  국내장 지표 갱신
 #   4 7 * * 1-5           16:04 KST  국내장 마감 값 갱신 → 저장소에 기록 (지난 날짜 보기용)
 #   13 14-20 * * 1-5      23:13~05:13 KST 1시간마다  미국장 지표 갱신
+# GitHub 예약이 통째로 빠지는 날이 있어(12/1 18:34~12/2 08:33 실행 0번) 이 PC의 작업 스케줄러가
+# 같은 시각에 workflow_dispatch로도 요청함 (scripts/trigger.ps1, 작업 이름 econ-brief-*). 둘 중 하나만 돌아도 됨.
 name: daily-brief
 
 on:
@@ -29,6 +31,10 @@ on:
         default: full
         type: choice
         options: [full, indicators]
+      commit:
+        description: "저장소에 기록 (PC 작업 스케줄러의 장중 갱신은 false)"
+        default: true
+        type: boolean
 
 permissions:
   contents: write
@@ -47,7 +53,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     env:
       FULL: ${{ github.event.schedule == '40 20 * * *' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'full') }}
-      COMMIT: ${{ github.event.schedule == '40 20 * * *' || github.event.schedule == '4 7 * * 1-5' || github.event_name == 'workflow_dispatch' }}
+      COMMIT: ${{ github.event.schedule == '40 20 * * *' || github.event.schedule == '4 7 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.commit) }}
     steps:
       - uses: actions/checkout@v4
 
