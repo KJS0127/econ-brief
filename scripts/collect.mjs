@@ -944,13 +944,21 @@ function publicItem(n) {
 // 장중 갱신: 오늘 브리핑이 이미 있으면 지표만 새로 받아 바꿔 끼움 (뉴스·일정은 아침 것 유지)
 // 자정~05시(미국장 시간)에는 오늘 파일이 없으므로 가장 최근 브리핑(latest)의 지표를 갱신
 // 05시가 지났는데 오늘 브리핑이 없으면(GitHub가 아침 예약 실행을 건너뛴 경우) 전체 수집으로 메움
+function kstHour(ms = Date.now()) {
+  return new Date(ms + KST_OFFSET).getUTCHours();
+}
+
 async function updateIndicatorsOnly(today) {
   let brief;
   try {
     brief = JSON.parse(await fs.readFile(path.join(DATA_DIR, `${today}.json`), "utf8"));
+    // 05시 전에 만들어진 오늘 브리핑(밤 뉴스로 미리 만든 것)이면 아침에 한 번 새로 수집
+    if (kstHour() >= 5 && brief.generatedAt && kstHour(Date.parse(brief.generatedAt)) < 5) {
+      console.log(`[브리핑] ${today} 브리핑이 05시 전에 만들어져 아침 전체 수집으로 다시 만듦`);
+      return false;
+    }
   } catch {
-    const kstHour = new Date(Date.now() + KST_OFFSET).getUTCHours();
-    if (kstHour >= 5) {
+    if (kstHour() >= 5) {
       console.log(`[브리핑] ${today} 아침 브리핑이 없어 전체 수집으로 전환`);
       return false;
     }
@@ -978,7 +986,14 @@ async function updateIndicatorsOnly(today) {
 
 async function main() {
   const today = kstDate();
-  if (process.argv.includes("--indicators-only") && (await updateIndicatorsOnly(today))) return;
+  let indicatorsOnly = process.argv.includes("--indicators-only");
+  // GitHub가 05:40 예약을 몇 시간 늦게 자정~05시에 돌리면(12/3 01:24 실측) 오늘 브리핑이 밤 뉴스로 미리 만들어짐
+  // → 05시 전 전체 수집은 지표 갱신으로 바꾸고, 아침 브리핑은 05시 이후 실행이 만듦
+  if (!indicatorsOnly && kstHour() < 5) {
+    console.log("[브리핑] 05시 전이라 전체 수집 대신 지표만 갱신");
+    indicatorsOnly = true;
+  }
+  if (indicatorsOnly && (await updateIndicatorsOnly(today))) return;
   console.log(`[브리핑] ${today} 수집 시작`);
 
   const [ind, news, events, ulsanStats, ulsanNews, redev] = await Promise.all([
