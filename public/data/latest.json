@@ -1,29 +1,29 @@
 {
- "date": "2026-12-12",
- "weekday": "토",
- "generatedAt": "2026-12-12T10:45:03.222Z",
- "indicatorsAt": "2026-12-12T10:45:03.222Z",
+ "date": "2026-12-13",
+ "weekday": "일",
+ "generatedAt": "2026-12-12T20:47:23.092Z",
+ "indicatorsAt": "2026-12-12T20:47:23.092Z",
  "top": [
   {
-   "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
-   "link": "https://www.hankyung.com/article/2026121255377",
-   "source": "한국경제 · 연합뉴스",
-   "outlets": 2,
-   "time": "2026-12-11T22:53:10.000Z"
+   "title": "‘반토막’ 비트코인, 더 떨어진다고?…“3만달러 초반까지 밀린다” 전망, 이유가",
+   "link": "https://www.mk.co.kr/news/world/12232554",
+   "source": "매일경제",
+   "outlets": 1,
+   "time": "2026-12-12T02:07:43.000Z"
   },
   {
-   "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
-   "link": "https://www.hankyung.com/article/2026121257037",
-   "source": "한국경제 · 연합뉴스 · 매일경제",
-   "outlets": 3,
-   "time": "2026-12-12T01:58:13.000Z"
+   "title": "\"농축산 가격 안정이 물가 잡았다\"…물가상승률 3개월 연속 둔화",
+   "link": "https://www.yna.co.kr/view/AKR20261212046700030",
+   "source": "연합뉴스",
+   "outlets": 1,
+   "time": "2026-12-12T20:31:04.000Z"
   },
   {
-   "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
-   "link": "https://www.mk.co.kr/news/stock/12232543",
-   "source": "매일경제 · 연합뉴스",
-   "outlets": 2,
-   "time": "2026-12-12T01:29:18.000Z"
+   "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
+   "link": "https://www.mk.co.kr/news/economy/12232713",
+   "source": "매일경제",
+   "outlets": 1,
+   "time": "2026-12-12T11:33:54.000Z"
   }
  ],
  "indicators": [
@@ -40,7 +40,7 @@
    "change": -2.2100830078125,
    "pct": -0.1666842357958194,
    "date": "2026-12-12",
-   "asOf": "2026-12-12T03:30:51.000Z",
+   "asOf": "2026-12-12T03:30:50.000Z",
    "spark": [
     1322.7,
     1315.91,
@@ -215,7 +215,7 @@
    "change": -154.7109375,
    "pct": -0.3147820476474441,
    "date": "2026-12-11",
-   "asOf": "2026-12-11T21:40:00.000Z",
+   "asOf": "2026-12-11T21:40:01.000Z",
    "spark": [
     51156.8711,
     50760.7891,
@@ -240,7 +240,7 @@
    "change": 3.050518035888672,
    "pct": 0.37312457860613996,
    "date": "2026-12-11",
-   "asOf": "2026-12-11T22:28:09.000Z",
+   "asOf": "2026-12-11T22:25:45.000Z",
    "spark": [
     825.2506,
     818.0406,
@@ -262,22 +262,24 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": true,
-   "value": 198.27146706458092,
-   "prev": 198.54599549546302,
-   "change": -0.2745284308820999,
-   "pct": -0.13826943736489167,
-   "date": "2026-12-12",
-   "asOf": "2026-12-12T03:30:51.000Z",
+   "value": 198.54599549546302,
+   "prev": 197.35086687563316,
+   "change": 1.195128619829859,
+   "pct": 0.6055856955434641,
+   "date": "2026-12-11",
+   "asOf": "2026-12-12T03:30:50.000Z",
    "spark": [
+    199.0181,
     197.6562,
     197.2849,
     196.7732,
     197.363,
     197.3509,
-    198.546,
-    198.2715
+    198.546
    ],
-   "alert": false
+   "alert": false,
+   "stale": true,
+   "latestDate": "2026-12-12"
   },
   {
    "id": "gold",
@@ -364,12 +366,12 @@
    "digits": 0,
    "isRate": false,
    "upIsBad": false,
-   "value": 47641.578125,
+   "value": 47769.1796875,
    "prev": 46930.4453125,
-   "change": 711.1328125,
-   "pct": 1.515290996632816,
+   "change": 838.734375,
+   "pct": 1.7871860567591966,
    "date": "2026-12-12",
-   "asOf": "2026-12-12T10:43:48.000Z",
+   "asOf": "2026-12-12T20:45:20.000Z",
    "spark": [
     46408.9492,
     47403.4336,
@@ -377,7 +379,7 @@
     50420.1289,
     46876.6289,
     46930.4453,
-    47641.5781
+    47769.1797
    ],
    "alert": false
   },
@@ -438,39 +440,18 @@
    "name": "거시·금리",
    "items": [
     {
-     "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
-     "link": "https://www.hankyung.com/article/2026121257037",
-     "source": "한국경제 · 연합뉴스 · 매일경제",
-     "outlets": 3,
-     "time": "2026-12-12T01:58:13.000Z"
+     "title": "\"농축산 가격 안정이 물가 잡았다\"…물가상승률 3개월 연속 둔화",
+     "link": "https://www.yna.co.kr/view/AKR20261212046700030",
+     "source": "연합뉴스",
+     "outlets": 1,
+     "time": "2026-12-12T20:31:04.000Z"
     },
     {
-     "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
-     "link": "https://www.hankyung.com/article/2026121258247",
-     "source": "한국경제 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-12T06:15:23.000Z"
-    },
-    {
-     "title": "“금리 내려라” 트럼프 이메일에…美연준 이사 “읽자마자 지웠다”",
-     "link": "https://www.mk.co.kr/news/it/12232525",
+     "title": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
+     "link": "https://www.mk.co.kr/news/economy/12232550",
      "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-12T00:26:52.000Z"
-    },
-    {
-     "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
-     "link": "https://www.yna.co.kr/view/AKR20261211175600003",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-12T00:05:00.000Z"
-    },
-    {
-     "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
-     "link": "https://www.yna.co.kr/view/AKR20261212017300002",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-11T23:27:47.000Z"
+     "time": "2026-12-12T01:56:29.000Z"
     }
    ]
   },
@@ -479,32 +460,11 @@
    "name": "증시",
    "items": [
     {
-     "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
-     "link": "https://www.hankyung.com/article/2026121255377",
-     "source": "한국경제 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-11T22:53:10.000Z"
-    },
-    {
      "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
      "link": "https://www.mk.co.kr/news/stock/12232543",
-     "source": "매일경제 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-12T01:29:18.000Z"
-    },
-    {
-     "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
-     "link": "https://www.mk.co.kr/news/stock/12232450",
      "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-11T21:12:55.000Z"
-    },
-    {
-     "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
-     "link": "https://www.hankyung.com/article/202612125431i",
-     "source": "한국경제",
-     "outlets": 1,
-     "time": "2026-12-11T15:29:39.000Z"
+     "time": "2026-12-12T01:29:18.000Z"
     },
     {
      "title": "\"비트코인 3만달러 초반 하락도 가능\"",
@@ -520,39 +480,11 @@
    "name": "부동산",
    "items": [
     {
-     "title": "240억 주고 산 이병헌 빌딩…\"330억 간다\"더니 지금은 [집코노미-핫!부동산]",
-     "link": "https://www.hankyung.com/article/2026121258547",
-     "source": "한국경제",
-     "outlets": 1,
-     "time": "2026-12-12T07:35:31.000Z"
-    },
-    {
      "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
      "link": "https://www.mk.co.kr/news/realestate/12232557",
      "source": "매일경제",
      "outlets": 1,
      "time": "2026-12-12T02:16:18.000Z"
-    },
-    {
-     "title": "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니",
-     "link": "https://www.mk.co.kr/news/realestate/12232524",
-     "source": "매일경제",
-     "outlets": 1,
-     "time": "2026-12-12T00:26:21.000Z"
-    },
-    {
-     "title": "5채 가진 중국인 큰손 6채째는 못 샀다…아파트 가격 '뚝' [도쿄나우]",
-     "link": "https://www.hankyung.com/article/202612114782i",
-     "source": "한국경제",
-     "outlets": 1,
-     "time": "2026-12-12T00:00:07.000Z"
-    },
-    {
-     "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
-     "link": "https://www.mk.co.kr/news/it/12232446",
-     "source": "매일경제",
-     "outlets": 1,
-     "time": "2026-12-11T21:09:03.000Z"
     }
    ]
   },
@@ -560,6 +492,20 @@
    "key": "industry",
    "name": "산업·기업",
    "items": [
+    {
+     "title": "AI 투자 ‘돈맥경화’ 우려 속 … “실적으로 답할게요” 오라클·마이크론 주목",
+     "link": "https://www.mk.co.kr/news/world/12232240",
+     "source": "매일경제",
+     "outlets": 1,
+     "time": "2026-12-12T20:00:00.000Z"
+    },
+    {
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261212033451030",
+     "source": "연합뉴스",
+     "outlets": 1,
+     "time": "2026-12-12T05:55:10.000Z"
+    },
     {
      "title": "“최초 국산화 개발 성공 반도체 기술 유출”…대형로펌 前 대표 구속기소",
      "link": "https://www.mk.co.kr/news/business/12232594",
@@ -574,13 +520,6 @@
    "name": "해외",
    "items": [
     {
-     "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
-     "link": "https://www.yna.co.kr/view/AKR20261212019100009",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-11T23:16:45.000Z"
-    },
-    {
      "title": "‘반토막’ 비트코인, 더 떨어진다고?…“3만달러 초반까지 밀린다” 전망, 이유가",
      "link": "https://www.mk.co.kr/news/world/12232554",
      "source": "매일경제",
@@ -588,11 +527,11 @@
      "time": "2026-12-12T02:07:43.000Z"
     },
     {
-     "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
-     "link": "https://www.hankyung.com/article/202612125429i",
-     "source": "한국경제",
+     "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
+     "link": "https://www.mk.co.kr/news/economy/12232713",
+     "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-11T15:03:49.000Z"
+     "time": "2026-12-12T11:33:54.000Z"
     },
     {
      "title": "“AI 스타트업 5년 뒤 두세 곳만 생존”…中 반도체 창업 열풍에 구조조정 경고",
@@ -607,6 +546,13 @@
      "source": "매일경제",
      "outlets": 1,
      "time": "2026-12-12T05:48:28.000Z"
+    },
+    {
+     "title": "“가상화폐 탈취·IT 위장 취업”…北 국적자 24명 美 FBI 공개수배",
+     "link": "https://www.mk.co.kr/news/world/12232546",
+     "source": "매일경제",
+     "outlets": 1,
+     "time": "2026-12-12T01:37:50.000Z"
     }
    ]
   }
@@ -685,13 +631,6 @@
     "time": "2026-12-10T11:05:00.000Z"
    },
    {
-    "title": "울산 아파트값 2주째 하락…동구 0.08%로 최대 낙폭",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3VXdEcGxMTXdPc0tVNmpFNmgyUGd5OFduaTdRdkt1bGxiNUVCajBNQ0RSRHNDZndLNHY1Y1JmRU5qUGtfdjRPNGRsRDVhU2EwallMMnFvR1lXQUJpNy1CV3J0Wi1aOTdkOU5KanB30gFyQVVfeXFMTzVUS2dVWVJIb044NWtWQmJrczdYQ0xJV3JnLXZOSWdPU1dHSkF6U2FMUGNuWWJUUWlaMzNZM0FpdS1OaHBNM3JWNTdtbkxlbExVa1EtQlB2c003dnBNdzhQbTJkUjB0bTl6a04zcXhBRGdR?oc=5",
-    "source": "울산신문",
-    "outlets": 1,
-    "time": "2026-12-10T11:00:00.000Z"
-   },
-   {
     "title": "울산시, 강동관광단지 토지거래허가구역 재지정 “부동산 투기 차단”",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ySno5ZXdraHhmWlV5TTNocGttQW5hdFdnYVR0Rl94cHViTVBhZGhrTWF5dmJDdVhOY18xMGp1anZBdlpfejl6LS1XcE9XcDNCRnU1UGxYbWxnZw?oc=5",
     "source": "경향신문",
@@ -711,6 +650,13 @@
     "source": "한국경제",
     "outlets": 1,
     "time": "2026-12-09T06:28:45.000Z"
+   },
+   {
+    "title": "'높이'가 곧 프리미엄... 최고 40층 '힐스테이트 울산역리버포레' 분양",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2RUxxRVdsRl9iOXcza0Q2Q3NwRU5mNURNbEJ2ZDJUVTFUVVBRMTgtNGdtTVk3YjZvRnNFNzd2QVVlNUpGdUg2bkVxa0hvV1Izd19iOGZxQ3BtX18xcnFqa3NmZFRUQ0pz0gFsQVVfeXFMTmFad2ZJR0w3cWtrTVVFemtXRDZHOWs4QlViZnA2X09Kd3JvQ0lEeV85eV94Z3ppTkVyakJGLU1OYi1FdjV3TjBLaTFrY0ZSWnQ1Q21HbkdiWU9ZOGxiTEpKZ3hXNk5fSUFJOFk1?oc=5",
+    "source": "리얼캐스트",
+    "outlets": 1,
+    "time": "2026-12-09T03:01:57.000Z"
    }
   ],
   "redev": {
@@ -881,11 +827,6 @@
      "note": "편입 토지 세목 변경 고시",
      "link": "https://eminwon.junggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=34953&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
      "auto": true,
-     "latestNews": {
-      "title": "울산 중구 B-04 재개발 2000억 유동화증권 발행 추진",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRm9mUjgxMHZNLW1zZnV2UGhFNlJXQUNTM1hKTVhKQjc1aUlKaGRUS3RfejVJMDZWMEZ5RFFqR1pMeGNBS2dpX3pjRUxXTjUtREVuclc2UG1mUWNKNi1PMUtrejYzVFIyalNxY0JR0gFyQVVfeXFMTnpxSjJ1R2taWkRMZ3hVTlRkMXlZaF9zNDJOQV9GZ3pLVUNtOEhIYVhMSzI3UHg4MHNrQ1d1WV9EVDd5a01yVmY4Qmh6cXB4dFFhVU5nOGlOUkxQUXd5YUJJS281N2pQQk83eFlrdVJfVFp3?oc=5",
-      "time": "2026-12-06T11:12:00.000Z"
-     },
      "stageIndex": 6
     },
     {
@@ -1023,16 +964,6 @@
     {
      "date": "2026-11-06",
      "no": "울산광역시 남구",
-     "seq": "남구-54974",
-     "title": "『양지아파트 가로주택정비사업』 조합설립변경인가(구역계확장) 정정고시",
-     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54974&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
-     "src": "남구 고시공고",
-     "stage": "조합설립",
-     "unknownZone": false
-    },
-    {
-     "date": "2026-11-06",
-     "no": "울산광역시 남구",
      "seq": "남구-54968",
      "title": "공시송달 공고(남구 B-07구역 주택재개발정비사업 사업시행계획인가)",
      "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54968&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
@@ -1048,6 +979,16 @@
      "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54969&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
      "src": "남구 고시공고",
      "stage": null,
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-06",
+     "no": "울산광역시 남구",
+     "seq": "남구-54974",
+     "title": "『양지아파트 가로주택정비사업』 조합설립변경인가(구역계확장) 정정고시",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54974&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": "조합설립",
      "unknownZone": false
     },
     {
@@ -1082,14 +1023,6 @@
     }
    ],
    "news": [
-    {
-     "title": "울산 중구 B-04 재개발 2000억 유동화증권 발행 추진",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRm9mUjgxMHZNLW1zZnV2UGhFNlJXQUNTM1hKTVhKQjc1aUlKaGRUS3RfejVJMDZWMEZ5RFFqR1pMeGNBS2dpX3pjRUxXTjUtREVuclc2UG1mUWNKNi1PMUtrejYzVFIyalNxY0JR0gFyQVVfeXFMTnpxSjJ1R2taWkRMZ3hVTlRkMXlZaF9zNDJOQV9GZ3pLVUNtOEhIYVhMSzI3UHg4MHNrQ1d1WV9EVDd5a01yVmY4Qmh6cXB4dFFhVU5nOGlOUkxQUXd5YUJJS281N2pQQk83eFlrdVJfVFp3?oc=5",
-     "source": "울산신문",
-     "outlets": 1,
-     "time": "2026-12-06T11:12:00.000Z",
-     "tags": []
-    },
     {
      "title": "울산 재개발 앞둔 도시의 기록 ‘그 집을 뭐라 부를까’",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Fb3FGd2NYaWM3OEpfTnFlM3YtcXlqUjlmLV84eEdocWlkUzJaeU81M2ZzNHhQTmN6UTk0RHNuOGxlWWMtOFl5R3gwVmczRkpxYWcweGpVRGFaNTFaYVlOSmN4ZFI?oc=5",
@@ -1140,5 +1073,11 @@
  "notes": [
   "주말 휴장 — 지표는 직전 거래일 기준입니다."
  ],
- "warnings": []
+ "warnings": [
+  "한국경제(market): HTTP 403",
+  "한국경제(industry): HTTP 403",
+  "한국경제(macro): HTTP 403",
+  "한국경제(realestate): HTTP 403",
+  "한국경제(global): HTTP 403"
+ ]
 }
