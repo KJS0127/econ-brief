@@ -40,6 +40,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read # 배포 전에 github-pages 아티팩트가 올라왔는지 조회하는 데 필요
 
 concurrency:
   group: daily-brief
@@ -48,6 +49,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -88,13 +90,43 @@ jobs:
           git config user.email "brief-bot@users.noreply.github.com"
           git add public/data
           git diff --cached --quiet || git commit -m "brief: $(TZ=Asia/Seoul date '+%F %H:%M')"
-          git pull --rebase -q || true
-          git push
+          # 같은 시각에 다른 실행(예약·PC 작업 스케줄러)이 먼저 올렸을 수 있음.
+          # 예전엔 git pull --rebase 중 충돌로 detached HEAD가 되어 exit 128로 실패했다(2026-12-03 20:45Z).
+          # → 밀렸으면 최신을 받아 합치고 다시 올린다. 데이터 파일은 방금 만든 쪽(ours)을 남긴다.
+          for i in 1 2 3; do
+            if git push -q; then exit 0; fi
+            git pull --no-rebase -X ours --no-edit -q || git merge --abort || true
+            sleep 5
+          done
+          echo "::error::데이터 커밋을 저장소에 올리지 못했습니다 (위 git 메시지 확인)"
+          exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+
+      # upload-pages-artifact가 끝난 직후에도 아티팩트 목록에 아직 안 보이는 때가 있어
+      # deploy-pages가 "No artifacts named github-pages"로 실패함 (2026-12-15 15:06Z·16:04Z·19:15Z·20:15Z 실패).
+      # 배포 전에 아티팩트가 실제로 조회될 때까지 기다린다 (보통 1~2초, 최대 60초).
+      # 확인이 안 되면 경고만 남기고 배포는 그대로 시도한다 — 이 단계가 새 실패를 만들지 않도록.
+      - name: Pages 아티팩트 반영 대기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          for i in $(seq 1 12); do
+            if gh api "repos/$REPO/actions/runs/$RUN_ID/artifacts" \
+                 --jq '[.artifacts[] | select(.name == "github-pages" and (.expired | not) and (.size_in_bytes // 0) > 0)] | length' \
+                 2>/dev/null | grep -qx 1; then
+              echo "github-pages 아티팩트 확인 (${i}번째 시도)"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::warning::github-pages 아티팩트를 60초 안에 확인하지 못했습니다. 배포를 그대로 시도합니다."
+
       - id: deploy
         uses: actions/deploy-pages@v4
 
