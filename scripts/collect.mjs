@@ -43,6 +43,23 @@ async function fetchWithTimeout(url, opts = {}, ms = 15000) {
   }
 }
 
+// 일시적인 네트워크 오류는 몇 번 다시 시도한다.
+// 11/18 02:37Z 실행에서 러너 회선이 잠깐 끊겨 구청 고시공고가 전부 'fetch failed'로 실패했고,
+// 그게 '사이트 개편 확인 필요' 알림 메일 오탐으로 나간 적이 있음
+const isNetErr = (e) => /fetch failed|ECONNRESET|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|ENETUNREACH|socket hang up|aborted|network/i.test(e?.message || "");
+async function withRetry(fn, tries = 3, waitMs = 2000) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try {
+      return await fn();
+    } catch (e) {
+      last = e;
+      if (i < tries - 1) await new Promise((r) => setTimeout(r, waitMs * (i + 1)));
+    }
+  }
+  throw last;
+}
+
 // ───────────────────────── 1. 시장 지표 ─────────────────────────
 // kind: index(%) / fx(원) / rate(%p, bp 표시) / commodity(%) / level
 // alert: 이 이상 움직이면 강조 (pct 기준 또는 abs 기준)
@@ -676,7 +693,7 @@ async function collectUlsanRedev(today) {
   await Promise.all(
     REDEV_KEYWORDS.map(async (k) => {
       try {
-        raw.push(...(await fetchEumNotices(k, addDays(today, -730), today)));
+        raw.push(...(await withRetry(() => fetchEumNotices(k, addDays(today, -730), today))));
       } catch (e) {
         errors.push(`토지이음(${k}): ${e.message}`);
       }
@@ -695,14 +712,14 @@ async function collectUlsanRedev(today) {
     .map((n) => ({ ...n, link: EUM_DETAIL + n.seq, stage: stageOf(n.title), src: "토지이음" }));
 
   // 1-2) 구청·군청 고시공고 (최근 2년) — 구청마다 순서대로, 검색어마다 한 번씩
-  const districtFails = [];
-  await Promise.all(
+  const districtResults = await Promise.all(
     DISTRICTS.map(async (d) => {
       let ok = 0;
+      let netErrs = 0;
       for (const k of DISTRICT_KEYWORDS) {
         try {
-          // 남구 서버가 느릴 때가 있어 한 번 더 시도
-          const rows = await fetchEminwon(d, k).catch(() => fetchEminwon(d, k));
+          // 남구 서버가 느릴 때가 있어 네트워크 오류는 몇 번 더 시도
+          const rows = await withRetry(() => fetchEminwon(d, k));
           ok++;
           for (const n of rows) {
             if (n.date < addDays(today, -730) || !DISTRICT_RE.test(n.title) || DISTRICT_EXCLUDE.test(n.title)) continue;
@@ -710,12 +727,23 @@ async function collectUlsanRedev(today) {
             notices.push({ ...n, stage: stageOf(n.title) });
           }
         } catch (e) {
+          if (isNetErr(e)) netErrs++;
           errors.push(`${d.name} 고시공고(${k}): ${e.message}`);
         }
       }
-      if (!ok) districtFails.push(d.name);
+      return { name: d.name, ok, netErrs, total: DISTRICT_KEYWORDS.length };
     })
   );
+  const districtFails = [];
+  const dead = districtResults.filter((r) => r.ok === 0);
+  const totalTries = districtResults.reduce((n, r) => n + r.total, 0);
+  const netTries = districtResults.reduce((n, r) => n + r.netErrs, 0);
+  if (dead.length && netTries === totalTries) {
+    // 모든 구청이 한 번도 응답하지 못했고 전부 네트워크 오류 → 러너 회선 문제로 보고 메일 알림은 하지 않는다
+    errors.push(`구청 고시공고: 네트워크 오류로 전부 실패 (일시 장애로 보고 알림에서 제외)`);
+  } else {
+    dead.forEach((r) => districtFails.push(r.name));
+  }
   notices.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 
   // 2) 재개발 뉴스 (최근 60일)
