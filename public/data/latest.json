@@ -1,8 +1,8 @@
 {
  "date": "2026-12-18",
  "weekday": "금",
- "generatedAt": "2026-12-17T20:18:15.417Z",
- "indicatorsAt": "2026-12-17T21:45:18.541Z",
+ "generatedAt": "2026-12-17T23:52:36.468Z",
+ "indicatorsAt": "2026-12-17T23:52:36.468Z",
  "top": [
   {
    "title": "‘이틀 연속 상승’ 코스피, 2.3% 뛴 5153 마감…코스닥도 올라",
@@ -12,11 +12,11 @@
    "time": "2026-12-17T06:50:50.000Z"
   },
   {
-   "title": "신복위·서금원, 소상공인 재기 지원",
-   "link": "https://www.hankyung.com/article/2026121771211",
-   "source": "한국경제 · 매일경제 · 연합뉴스",
-   "outlets": 3,
-   "time": "2026-12-17T09:19:26.000Z"
+   "title": "S&P \"한국도 300% 빚폭탄\"…2070년 전 세계 향한 경고",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01856486645679832",
+   "source": "이데일리 · 연합뉴스",
+   "outlets": 2,
+   "time": "2026-12-17T22:59:58.000Z"
   },
   {
    "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
@@ -35,12 +35,12 @@
    "digits": 1,
    "isRate": false,
    "upIsBad": true,
-   "value": 1339.4100341796875,
+   "value": 1340.0400390625,
    "prev": 1340.8900146484375,
-   "change": -1.47998046875,
-   "pct": -0.11037299499452459,
+   "change": -0.8499755859375,
+   "pct": -0.0633889115924509,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:45:16.000Z",
+   "asOf": "2026-12-17T23:51:15.000Z",
    "spark": [
     1325.91,
     1323.7,
@@ -48,7 +48,7 @@
     1323.3199,
     1323.24,
     1340.89,
-    1339.41
+    1340.04
    ],
    "alert": false
   },
@@ -90,7 +90,7 @@
    "change": 222.52001953125,
    "pct": 3.190671988829172,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:20:00.000Z",
+   "asOf": "2026-12-17T22:04:54.000Z",
    "spark": [
     7258.0698,
     7046.5698,
@@ -115,7 +115,7 @@
    "change": 971.67578125,
    "pct": 4.143871809497409,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:45:14.000Z",
+   "asOf": "2026-12-17T22:15:59.000Z",
    "spark": [
     24063.3809,
     23334.3398,
@@ -160,12 +160,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 80.61000061035156,
+   "value": 80.43000030517578,
    "prev": 78.33999633789062,
-   "change": 2.2700042724609375,
-   "pct": 2.8976313231750903,
+   "change": 2.0900039672851562,
+   "pct": 2.6678632435348817,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:35:08.000Z",
+   "asOf": "2026-12-17T23:40:54.000Z",
    "spark": [
     81.91,
     77.2,
@@ -173,7 +173,7 @@
     77.52,
     76.08,
     78.34,
-    80.61
+    80.43
    ],
    "alert": false
   },
@@ -215,7 +215,7 @@
    "change": 1057.3671875,
    "pct": 2.2066906211368686,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:20:00.000Z",
+   "asOf": "2026-12-17T22:04:58.000Z",
    "spark": [
     50735.1719,
     49148.5898,
@@ -235,12 +235,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": true,
-   "value": 827.299976348877,
+   "value": 827.2000312805176,
    "prev": 828.7272453308105,
-   "change": -1.4272689819335938,
-   "pct": -0.1722242136933555,
+   "change": -1.5272140502929688,
+   "pct": -0.18428428157726814,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:40:44.000Z",
+   "asOf": "2026-12-17T23:50:42.000Z",
    "spark": [
     819.4718,
     817.5602,
@@ -248,7 +248,7 @@
     819.8272,
     817.9365,
     828.7272,
-    827.3
+    827.2
    ],
    "alert": false
   },
@@ -260,12 +260,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": true,
-   "value": 199.9865604190215,
+   "value": 200.02835320991315,
    "prev": 200.1208942056143,
-   "change": -0.13433378659280493,
-   "pct": -0.06712631738232372,
+   "change": -0.09254099570114249,
+   "pct": -0.046242545571508996,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:45:16.000Z",
+   "asOf": "2026-12-17T23:51:16.000Z",
    "spark": [
     198.546,
     198.2715,
@@ -273,7 +273,7 @@
     198.1581,
     198.1462,
     200.1209,
-    199.9866
+    200.0284
    ],
    "alert": false
   },
@@ -285,12 +285,12 @@
    "digits": 1,
    "isRate": false,
    "upIsBad": false,
-   "value": 3716.300048828125,
+   "value": 3715.800048828125,
    "prev": 3638.800048828125,
-   "change": 77.5,
-   "pct": 2.129822989998004,
+   "change": 77,
+   "pct": 2.116082196514146,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:35:13.000Z",
+   "asOf": "2026-12-17T23:41:14.000Z",
    "spark": [
     3801.8,
     3745.8,
@@ -298,7 +298,7 @@
     3689.6001,
     3738.1001,
     3638.8,
-    3716.3
+    3715.8
    ],
    "alert": true
   },
@@ -310,12 +310,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 106.06800079345703,
+   "value": 106.03099822998047,
    "prev": 106.62000274658203,
-   "change": -0.552001953125,
-   "pct": -0.517728323865285,
+   "change": -0.5890045166015625,
+   "pct": -0.5524334097059893,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:35:16.000Z",
+   "asOf": "2026-12-17T23:04:58.000Z",
    "spark": [
     105.67,
     105.51,
@@ -323,7 +323,7 @@
     105.92,
     105.72,
     106.62,
-    106.068
+    106.031
    ],
    "alert": false
   },
@@ -360,12 +360,12 @@
    "digits": 0,
    "isRate": false,
    "upIsBad": false,
-   "value": 45869.1796875,
+   "value": 44662.578125,
    "prev": 43988.5390625,
-   "change": 1880.640625,
-   "pct": 4.275296850227146,
+   "change": 674.0390625,
+   "pct": 1.5323060889617377,
    "date": "2026-12-17",
-   "asOf": "2026-12-17T21:45:15.000Z",
+   "asOf": "2026-12-17T23:51:05.000Z",
    "spark": [
     46930.4453,
     47602.0625,
@@ -373,7 +373,7 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    45869.1797
+    44662.5781
    ],
    "alert": false
   },
@@ -434,13 +434,6 @@
    "name": "거시·금리",
    "items": [
     {
-     "title": "신복위·서금원, 소상공인 재기 지원",
-     "link": "https://www.hankyung.com/article/2026121771211",
-     "source": "한국경제 · 매일경제 · 연합뉴스",
-     "outlets": 3,
-     "time": "2026-12-17T09:19:26.000Z"
-    },
-    {
      "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
      "link": "https://www.mk.co.kr/news/world/12237208",
      "source": "매일경제 · 한국경제",
@@ -455,18 +448,25 @@
      "time": "2026-12-17T10:57:17.000Z"
     },
     {
-     "title": "SC제일은행도 해킹…인터넷뱅킹 서비스에서 고객 236명 정보유출(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261217103251002",
-     "source": "연합뉴스 · 매일경제",
-     "outlets": 2,
-     "time": "2026-12-17T04:42:12.000Z"
-    },
-    {
      "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
      "link": "https://www.yna.co.kr/view/AKR20261217153300002",
      "source": "연합뉴스",
      "outlets": 1,
      "time": "2026-12-17T07:22:58.000Z"
+    },
+    {
+     "title": "KB자산운용 대표에 이현경 미래운용 부사장",
+     "link": "https://www.hankyung.com/article/2026121774001",
+     "source": "한국경제 · 연합뉴스",
+     "outlets": 2,
+     "time": "2026-12-17T11:15:29.000Z"
+    },
+    {
+     "title": "신복위·서금원, 소상공인 재기 지원",
+     "link": "https://www.hankyung.com/article/2026121771211",
+     "source": "한국경제 · 매일경제",
+     "outlets": 2,
+     "time": "2026-12-17T09:19:26.000Z"
     }
    ]
   },
@@ -482,32 +482,32 @@
      "time": "2026-12-17T06:50:50.000Z"
     },
     {
-     "title": "올해 증시 30일 폐장…내년 1월 4일 오전 10시 정규장 개장",
-     "link": "https://www.yna.co.kr/view/AKR20261217068000008",
-     "source": "연합뉴스 · 한국경제",
+     "title": "‘급등’ 엔비디아, MS 제치고 시총 3위 탈환…러트닉 안도감, 뭐라했길래",
+     "link": "https://www.mk.co.kr/news/world/12237426",
+     "source": "매일경제 · 연합뉴스",
      "outlets": 2,
-     "time": "2026-12-17T01:49:00.000Z"
+     "time": "2026-12-17T23:06:17.000Z"
     },
     {
-     "title": "한국투자증권, ELW 236종목 신규 상장",
-     "link": "https://www.hankyung.com/article/2026121755896",
-     "source": "한국경제 · 연합뉴스",
+     "title": "지투지 공개매수에 메타바이오 소액주주 결집…“적정주가 8800원”",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01899126645679832",
+     "source": "이데일리 · 연합뉴스",
      "outlets": 2,
-     "time": "2026-12-17T00:52:09.000Z"
+     "time": "2026-12-17T23:06:02.000Z"
     },
     {
-     "title": "예탁결제원, '자본시장 인프라의 이해' 발간",
-     "link": "https://www.hankyung.com/article/2026121756626",
-     "source": "한국경제 · 연합뉴스",
+     "title": "11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도",
+     "link": "https://www.mk.co.kr/news/stock/12237353",
+     "source": "매일경제 · 연합뉴스",
      "outlets": 2,
-     "time": "2026-12-17T01:05:31.000Z"
+     "time": "2026-12-17T21:17:45.000Z"
     },
     {
-     "title": "[특징주] 실적 개선·주주환원 기대감에 지주사 강세 마감(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261217072451008",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-17T06:59:44.000Z"
+     "title": "마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261218016751009",
+     "source": "연합뉴스 · 이데일리",
+     "outlets": 2,
+     "time": "2026-12-17T23:29:48.000Z"
     }
    ]
   },
@@ -544,11 +544,11 @@
      "time": "2026-12-17T14:51:38.000Z"
     },
     {
-     "title": "모기지 금리 7.2%…美주택건설 심리 14년만의 최저",
-     "link": "https://www.yna.co.kr/view/AKR20261217079100009",
-     "source": "연합뉴스",
+     "title": "강남4구 집값 올해 상승분 모두 반납",
+     "link": "https://www.mk.co.kr/news/realestate/12237024",
+     "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-17T02:02:11.000Z"
+     "time": "2026-12-17T08:40:35.000Z"
     }
    ]
   },
@@ -557,18 +557,11 @@
    "name": "산업·기업",
    "items": [
     {
-     "title": "문체부·관광공사, 무장애 관광 협력체계 ‘엑세스 코리아’ 출범",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01321846645679832",
-     "source": "이데일리 · 연합뉴스",
+     "title": "마이크론 매출 역대 최대…\"내년 HBM 완판\"",
+     "link": "https://www.hankyung.com/article/2026121876787",
+     "source": "한국경제 · 연합뉴스",
      "outlets": 2,
-     "time": "2026-12-17T20:10:33.000Z"
-    },
-    {
-     "title": "6800억 함정 사업 결실…李, 페루를 K방산 남미 거점 세웠다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01213606645679832",
-     "source": "이데일리 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-17T18:30:51.000Z"
+     "time": "2026-12-17T22:41:15.000Z"
     },
     {
      "title": "현대차그룹, '기술통' 임원 대거 발탁…삼성 출신 IT전문가 영입",
@@ -590,6 +583,13 @@
      "source": "한국경제 · 연합뉴스",
      "outlets": 2,
      "time": "2026-12-17T09:07:41.000Z"
+    },
+    {
+     "title": "현대차 'AI 인프라' 구축…산은, 1.8조원 금융 주선",
+     "link": "https://www.hankyung.com/article/2026121771741",
+     "source": "한국경제 · 연합뉴스",
+     "outlets": 2,
+     "time": "2026-12-17T08:36:31.000Z"
     }
    ]
   },
@@ -597,6 +597,13 @@
    "key": "global",
    "name": "해외",
    "items": [
+    {
+     "title": "S&P \"한국도 300% 빚폭탄\"…2070년 전 세계 향한 경고",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01856486645679832",
+     "source": "이데일리 · 연합뉴스",
+     "outlets": 2,
+     "time": "2026-12-17T22:59:58.000Z"
+    },
     {
      "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
      "link": "https://www.hankyung.com/article/2026121772401",
@@ -612,25 +619,18 @@
      "time": "2026-12-17T07:24:00.000Z"
     },
     {
+     "title": "HLB 자회사 엘레바, 담관암 신약 ‘리픽투’ 미국 출시",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01977846645679832",
+     "source": "이데일리 · 한국경제",
+     "outlets": 2,
+     "time": "2026-12-17T23:20:04.000Z"
+    },
+    {
      "title": "\"틱톡, 중독적 설계\" … EU, 2.8조 과징금",
      "link": "https://www.mk.co.kr/news/world/12237252",
      "source": "매일경제 · 한국경제",
      "outlets": 2,
      "time": "2026-12-17T14:11:55.000Z"
-    },
-    {
-     "title": "美재무 \"백미러 너무 본다\"…연준에 과잉긴축 경계 촉구",
-     "link": "https://www.yna.co.kr/view/AKR20261217124800009",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-17T05:48:29.000Z"
-    },
-    {
-     "title": "글로벌 큰손들,190조원 산타랠리 되살리나…나스닥 2.9% 급등",
-     "link": "https://www.hankyung.com/article/202612187539i",
-     "source": "한국경제",
-     "outlets": 1,
-     "time": "2026-12-17T15:47:48.000Z"
     }
    ]
   }
@@ -681,17 +681,17 @@
   ],
   "news": [
    {
-    "title": "힐스테이트 울산역리버포레, 견본주택 개관…분양 돌입",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Nm15SU1XSGR3UHBPWlEzd1FzSmdZQi1rNVpiMldpc29KUk9QRTl2MHFOZVlzRGFUSHNEWFgtT1R1aHg3ZEhzWEFITGNBWS13cjMwa0FfS0FEZDhqYVBHcEFMdTh0U2pzWS1kRA?oc=5",
-    "source": "경상일보 · 울산신문 · 헤럴드경제 · 리얼캐스트 · 뉴시스 · 브릿지경제 · 뉴스락 · 한국건설경제뉴스",
-    "outlets": 8,
-    "time": "2026-12-17T15:00:00.000Z"
+    "title": "현대엔지니어링, ‘힐스테이트 울산역리버포레’ 18일 견본주택 개관",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44eW8wTUNXLW5TaXUtajdMWU1iMEZCOVlyVzNaaEFwS3MxcXVaNHZQaEVkeUliWFRtdE9udTZuTzA5SGZSZVpHODdRNkVUUWUxY2xrVDE5LXYyR3pSVng2SXZCZWNuT3pGWmlIWHBpTWNZcE0?oc=5",
+    "source": "대한경제 · 경상일보 · 울산신문 · 헤럴드경제 · 리얼캐스트 · 뉴시스 · 브릿지경제 · 뉴스락 · 한국건설경제뉴스",
+    "outlets": 9,
+    "time": "2026-12-17T20:00:27.000Z"
    },
    {
     "title": "KTX울산역세권 첫 힐스테이트 분양",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTU9OM0Q1ek5xcXE1cmdIWHcwU3JYNXd6YmdjWFRzOEZoS2p0UFRXcDU2Zl9CX1BuZUdHY3VxRmtqeHVrRUl5dUp1bkQzMHBpYkxDNVhmd01PV1RSOW1RQ2lKdjJsUQ?oc=5",
-    "source": "울산제일일보 · 울산매일 · 이데일리 · 팍스경제TV · 프라임경제",
-    "outlets": 5,
+    "source": "울산제일일보 · 울산매일 · 이데일리 · 프라임경제",
+    "outlets": 4,
     "time": "2026-12-17T10:16:00.000Z"
    },
    {
@@ -702,15 +702,15 @@
     "time": "2026-12-16T00:00:03.000Z"
    },
    {
-    "title": "울산 북구 저탄소 실천 우수아파트 6곳에 현판",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZXJvdUxQeE9KYi1WazNUalFNQW9YQzY4LXV2aldvc1VONzNKYlJsclFZdDdDQVZWMVc4NGJVZnJyQnNhVUV1UDh0clpHeWtiZlBSa1VCaUZqcUxNUG9HYVRMVnlHa3Z6M3RHMF9B0gFyQVVfeXFMTV9CUXJzdnpyUjBYVzF6eVQtY1h1c3RGTUZVUm1JeF84VUFDTFFSM2ZZNWpkWm1Qak1JNkdQaFVaaDloWS1jWE5iVklBTGdaZk5YQVhsSXNlczltSHBVS2c4WXJ6SzdCNDh3dFVqb0pjaDhn?oc=5",
+    "title": "울산 울주군, 2026년 모범부동산중개사무소 4곳 명패 수여",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJOFhPb2NmM3NqRzBIYU45c1RiNGg5ZS1aYmJ3Z2RiZWlyRVRCRkNMcGZMX2t2a29HQW1SVUhBVV9ZZzZPZHBPZEhOVVZBcDhnMXVoTHVKMURTV0J4aFBqb0ZsLS0xWDFsNElZS0tn0gFyQVVfeXFMTjhZRU1JbS16X1BXdlBPcWRIQnAtM1A2MHhfSjNuN0FtTDcxMFZRWlRVMmVFNDk4YVE4T3NJcDJiejdyUExTRWRja3pYemdSblZLcVFrdmxDampMYUhSX3V1aEwtdjMycUZ5SEt6UTlLdzZB?oc=5",
     "source": "울산신문",
     "outlets": 1,
     "time": "2026-12-17T11:10:00.000Z"
    },
    {
-    "title": "울산 울주군, 2026년 모범부동산중개사무소 4곳 명패 수여",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJOFhPb2NmM3NqRzBIYU45c1RiNGg5ZS1aYmJ3Z2RiZWlyRVRCRkNMcGZMX2t2a29HQW1SVUhBVV9ZZzZPZHBPZEhOVVZBcDhnMXVoTHVKMURTV0J4aFBqb0ZsLS0xWDFsNElZS0tn0gFyQVVfeXFMTjhZRU1JbS16X1BXdlBPcWRIQnAtM1A2MHhfSjNuN0FtTDcxMFZRWlRVMmVFNDk4YVE4T3NJcDJiejdyUExTRWRja3pYemdSblZLcVFrdmxDampMYUhSX3V1aEwtdjMycUZ5SEt6UTlLdzZB?oc=5",
+    "title": "울산 북구 저탄소 실천 우수아파트 6곳에 현판",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZXJvdUxQeE9KYi1WazNUalFNQW9YQzY4LXV2aldvc1VONzNKYlJsclFZdDdDQVZWMVc4NGJVZnJyQnNhVUV1UDh0clpHeWtiZlBSa1VCaUZqcUxNUG9HYVRMVnlHa3Z6M3RHMF9B0gFyQVVfeXFMTV9CUXJzdnpyUjBYVzF6eVQtY1h1c3RGTUZVUm1JeF84VUFDTFFSM2ZZNWpkWm1Qak1JNkdQaFVaaDloWS1jWE5iVklBTGdaZk5YQVhsSXNlczltSHBVS2c4WXJ6SzdCNDh3dFVqb0pjaDhn?oc=5",
     "source": "울산신문",
     "outlets": 1,
     "time": "2026-12-17T11:10:00.000Z"
@@ -730,11 +730,11 @@
     "time": "2026-12-17T02:37:26.000Z"
    },
    {
-    "title": "현대엔지니어링, ‘힐스테이트 울산역리버포레’ 공급… 22일 1순위 청약",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yekhpdktTcmJzT0pzd0VHYmkxSkY3LWVibE8tNGZBNjhnLVdwZl94TDZ3N0dSbGR3ZVZmWXZEVlVCWGVCNXNLU0t2MndGYzRhT3U3Y3YzWmtUTmpSTkdqaTVuc0ZBZDh1b0trNjloNjIxXzRNc0HSAWZBVV95cUxOV19WRXYyV1lzRjBVZW91M3VvVDVrd3Npb2IxSmxQQUpvc2l6TDBPemFqalZRRTcyTTgwNlptb1kwSW5uZUtYOFlKNXNDQW5odmxSTmtKY25adTNNeDVqR3RUU2pod1E?oc=5",
-    "source": "동아일보",
+    "title": "울산 서부권 개발 속도···산업용지 완판 이어 주거시설도 분양",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjdjlEUmc3d1F3cmkyVS0wTTZGR2lfa3lMZ2FJcnYtNXBVSUg4TkJ1TkZJazF5ZXl4aEN1emhLdkV5VklsRVJYSzlBVmh0dUlSZ2pxWlMxMjJieHVlUnlzYlg1TElSMExlMXc?oc=5",
+    "source": "뉴스웨이",
     "outlets": 1,
-    "time": "2026-12-17T02:35:14.000Z"
+    "time": "2026-12-17T02:00:36.000Z"
    }
   ],
   "redev": {
