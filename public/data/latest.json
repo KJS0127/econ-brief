@@ -1,29 +1,29 @@
 {
- "date": "2026-12-22",
- "weekday": "화",
- "generatedAt": "2026-12-22T02:27:26.885Z",
- "indicatorsAt": "2026-12-22T14:55:10.568Z",
+ "date": "2026-12-23",
+ "weekday": "수",
+ "generatedAt": "2026-12-22T20:17:02.498Z",
+ "indicatorsAt": "2026-12-22T20:17:02.498Z",
  "top": [
   {
-   "title": "코스피, 美반도체 수출통제법 통과에 개장초 1%대 약세(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261222040651008",
-   "source": "연합뉴스 · 매일경제",
+   "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
+   "link": "https://www.yna.co.kr/view/AKR20261223000300009",
+   "source": "연합뉴스 · 한국경제",
    "outlets": 2,
-   "time": "2026-12-22T00:46:03.000Z"
+   "time": "2026-12-22T15:01:28.000Z"
   },
   {
-   "title": "“돈 준다는데도 싫다” 이유가…김민석 꺼낸 ‘국민배당’에 등 돌린 2030",
-   "link": "https://www.mk.co.kr/news/politics/12240113",
-   "source": "매일경제 · 연합뉴스",
+   "title": "외국인 부동산 위법 의심 543건 적발",
+   "link": "https://www.hankyung.com/article/2026122259991",
+   "source": "한국경제 · 연합뉴스",
    "outlets": 2,
-   "time": "2026-12-22T02:08:09.000Z"
+   "time": "2026-12-22T08:30:25.000Z"
   },
   {
-   "title": "농축산용 미생물 기업 누적 수출 2000만달러 돌파…올해 22개국에 273만달러",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03473526645681144",
-   "source": "이데일리 · 연합뉴스",
-   "outlets": 2,
-   "time": "2026-12-22T02:00:05.000Z"
+   "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261222156051008",
+   "source": "연합뉴스",
+   "outlets": 1,
+   "time": "2026-12-22T07:48:33.000Z"
   }
  ],
  "indicators": [
@@ -35,12 +35,12 @@
    "digits": 1,
    "isRate": false,
    "upIsBad": true,
-   "value": 1338.280029296875,
+   "value": 1337.6099853515625,
    "prev": 1342.4000244140625,
-   "change": -4.1199951171875,
-   "pct": -0.30691262233743,
+   "change": -4.7900390625,
+   "pct": -0.3568265029338613,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:55:08.000Z",
+   "asOf": "2026-12-22T20:15:14.000Z",
    "spark": [
     1323.24,
     1340.89,
@@ -48,7 +48,7 @@
     1338.8,
     1347,
     1342.4,
-    1338.28
+    1337.61
    ],
    "alert": false
   },
@@ -60,10 +60,10 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 5173.41015625,
+   "value": 5173.41,
    "prev": 5290.33984375,
-   "change": -116.9296875,
-   "pct": -2.2102490757402014,
+   "change": -116.92984375000015,
+   "pct": -2.2102520292366643,
    "date": "2026-12-22",
    "asOf": "2026-12-22T11:05:40.000Z",
    "spark": [
@@ -73,7 +73,7 @@
     5153.6602,
     5150.48,
     5290.3398,
-    5173.4102
+    5173.41
    ],
    "alert": true
   },
@@ -85,12 +85,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 7300.1201171875,
+   "value": 7301.68017578125,
    "prev": 7349.16015625,
-   "change": -49.0400390625,
-   "pct": -0.6672876630779984,
+   "change": -47.47998046875,
+   "pct": -0.646059950515179,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:55:09.000Z",
+   "asOf": "2026-12-22T20:15:21.000Z",
    "spark": [
     6984.5801,
     6893.46,
@@ -98,7 +98,7 @@
     7196.6001,
     7301.3301,
     7349.1602,
-    7300.1201
+    7301.6802
    ],
    "alert": false
   },
@@ -110,12 +110,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 24680.423828125,
+   "value": 24669.392578125,
    "prev": 25017.279296875,
-   "change": -336.85546875,
-   "pct": -1.346491218140087,
+   "change": -347.88671875,
+   "pct": -1.3905857412458749,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:55:07.000Z",
+   "asOf": "2026-12-22T20:15:21.000Z",
    "spark": [
     23308.75,
     23106.4297,
@@ -123,7 +123,7 @@
     24420.1797,
     24888.1797,
     25017.2793,
-    24680.4238
+    24669.3926
    ],
    "alert": false
   },
@@ -140,7 +140,7 @@
    "change": 0.0009999275207519531,
    "pct": 0.01995863223693152,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:40:04.000Z",
+   "asOf": "2026-12-22T19:59:54.000Z",
    "spark": [
     4.859,
     4.839,
@@ -160,12 +160,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 83.77999877929688,
+   "value": 84.4000015258789,
    "prev": 81.94000244140625,
-   "change": 1.839996337890625,
-   "pct": 2.2455409849497765,
+   "change": 2.4599990844726562,
+   "pct": 3.0021955225492643,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:45:09.000Z",
+   "asOf": "2026-12-22T20:05:17.000Z",
    "spark": [
     77.52,
     76.08,
@@ -173,9 +173,9 @@
     81.51,
     81.25,
     81.94,
-    83.78
+    84.4
    ],
-   "alert": false
+   "alert": true
   },
   {
    "id": "kosdaq",
@@ -185,12 +185,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 744.27001953125,
+   "value": 759.19,
    "prev": 759.1900024414062,
-   "change": -14.91998291015625,
-   "pct": -1.9652501827179636,
+   "change": -0.000002441406195430318,
+   "pct": -3.215803932585037e-7,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T11:05:40.000Z",
+   "asOf": "2026-12-21T06:00:00.000Z",
    "spark": [
     734.17,
     740.52,
@@ -198,7 +198,7 @@
     743.46,
     746.92,
     759.19,
-    744.27
+    759.19
    ],
    "alert": false
   },
@@ -210,12 +210,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 49776.7109375,
+   "value": 49727.03125,
    "prev": 49799.828125,
-   "change": -23.1171875,
-   "pct": -0.046420215431215404,
+   "change": -72.796875,
+   "pct": -0.14617896836365837,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:55:09.000Z",
+   "asOf": "2026-12-22T20:15:21.000Z",
    "spark": [
     48499.5508,
     47713.5117,
@@ -223,7 +223,7 @@
     48973.7891,
     49574.6289,
     49799.8281,
-    49776.7109
+    49727.0313
    ],
    "alert": false
   },
@@ -235,12 +235,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": true,
-   "value": 825.5999565124512,
+   "value": 825,
    "prev": 830.4572105407715,
-   "change": -4.8572540283203125,
-   "pct": -0.5848891389789246,
+   "change": -5.457210540771484,
+   "pct": -0.6571332600288816,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:53:08.000Z",
+   "asOf": "2026-12-22T20:13:10.000Z",
    "spark": [
     819.8272,
     817.9365,
@@ -248,7 +248,7 @@
     834.3915,
     829.0528,
     830.4572,
-    825.6
+    825
    ],
    "alert": false
   },
@@ -260,12 +260,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": true,
-   "value": 199.87454787318705,
+   "value": 199.46466075552595,
    "prev": 200.20282546560105,
-   "change": -0.3282775924139969,
-   "pct": -0.1639725072063989,
+   "change": -0.7381647100750968,
+   "pct": -0.36870843773477546,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:55:08.000Z",
+   "asOf": "2026-12-22T20:15:14.000Z",
    "spark": [
     198.1581,
     198.1462,
@@ -273,7 +273,7 @@
     201.6391,
     199.6659,
     200.2028,
-    199.8745
+    199.4647
    ],
    "alert": false
   },
@@ -285,12 +285,12 @@
    "digits": 1,
    "isRate": false,
    "upIsBad": false,
-   "value": 3622.10009765625,
+   "value": 3608.89990234375,
    "prev": 3635.89990234375,
-   "change": -13.7998046875,
-   "pct": -0.3795430308354875,
+   "change": -27,
+   "pct": -0.7425947007670766,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:45:08.000Z",
+   "asOf": "2026-12-22T20:05:20.000Z",
    "spark": [
     3689.6001,
     3738.1001,
@@ -298,7 +298,7 @@
     3734.6001,
     3677.8999,
     3635.8999,
-    3622.1001
+    3608.8999
    ],
    "alert": false
   },
@@ -310,12 +310,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": false,
-   "value": 106.08000183105469,
+   "value": 106.12000274658203,
    "prev": 106.16000366210938,
-   "change": -0.0800018310546875,
-   "pct": -0.07535967247073651,
+   "change": -0.04000091552734375,
+   "pct": -0.037679836235368254,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:45:08.000Z",
+   "asOf": "2026-12-22T20:05:19.000Z",
    "spark": [
     105.92,
     105.72,
@@ -323,7 +323,7 @@
     106.05,
     106.29,
     106.16,
-    106.08
+    106.12
    ],
    "alert": false
   },
@@ -335,12 +335,12 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": true,
-   "value": 17.579999923706055,
+   "value": 17.59000015258789,
    "prev": 17,
-   "change": 0.5799999237060547,
-   "pct": 3.4117642570944393,
+   "change": 0.5900001525878906,
+   "pct": 3.4705891328699447,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:40:01.000Z",
+   "asOf": "2026-12-22T20:00:16.000Z",
    "spark": [
     24.61,
     25.4,
@@ -348,7 +348,7 @@
     20.38,
     17.39,
     17,
-    17.58
+    17.59
    ],
    "alert": false
   },
@@ -360,12 +360,12 @@
    "digits": 0,
    "isRate": false,
    "upIsBad": false,
-   "value": 45314.83984375,
+   "value": 45416.12109375,
    "prev": 44984.3203125,
-   "change": 330.51953125,
-   "pct": 0.7347438595357793,
+   "change": 431.80078125,
+   "pct": 0.9598917539496834,
    "date": "2026-12-22",
-   "asOf": "2026-12-22T14:55:06.000Z",
+   "asOf": "2026-12-22T20:15:20.000Z",
    "spark": [
     43988.5391,
     44772.5352,
@@ -373,7 +373,7 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    45314.8398
+    45416.1211
    ],
    "alert": false
   },
@@ -434,39 +434,39 @@
    "name": "거시·금리",
    "items": [
     {
-     "title": "코스피, 美반도체 수출통제법 통과에 개장초 1%대 약세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261222040651008",
-     "source": "연합뉴스 · 매일경제",
+     "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261223000300009",
+     "source": "연합뉴스 · 한국경제",
      "outlets": 2,
-     "time": "2026-12-22T00:46:03.000Z"
+     "time": "2026-12-22T15:01:28.000Z"
     },
     {
-     "title": "“돈 준다는데도 싫다” 이유가…김민석 꺼낸 ‘국민배당’에 등 돌린 2030",
-     "link": "https://www.mk.co.kr/news/politics/12240113",
-     "source": "매일경제 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-22T02:08:09.000Z"
-    },
-    {
-     "title": "농축산용 미생물 기업 누적 수출 2000만달러 돌파…올해 22개국에 273만달러",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03473526645681144",
-     "source": "이데일리 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-22T02:00:05.000Z"
-    },
-    {
-     "title": "[속보] 정부, 내년 성장률 3.9% 전망…1.7%포인트 상향",
-     "link": "https://www.mk.co.kr/news/economy/12240076",
-     "source": "매일경제 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-22T01:34:29.000Z"
-    },
-    {
-     "title": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261221139351008",
+     "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261222156051008",
      "source": "연합뉴스",
      "outlets": 1,
-     "time": "2026-12-21T08:02:19.000Z"
+     "time": "2026-12-22T07:48:33.000Z"
+    },
+    {
+     "title": "코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
+     "link": "https://www.yna.co.kr/view/AKR20261222141000002",
+     "source": "연합뉴스",
+     "outlets": 1,
+     "time": "2026-12-22T06:49:37.000Z"
+    },
+    {
+     "title": "스틱인베 대표파트너에 곽동걸",
+     "link": "https://www.hankyung.com/article/2026122262001",
+     "source": "한국경제 · 매일경제",
+     "outlets": 2,
+     "time": "2026-12-22T08:56:48.000Z"
+    },
+    {
+     "title": "[美특징주]엔비디아, 수출 규제 강화에 신용등급 하향까지…주가 4%↓",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01794166645681472",
+     "source": "이데일리",
+     "outlets": 1,
+     "time": "2026-12-22T19:57:56.000Z"
     }
    ]
   },
@@ -475,39 +475,39 @@
    "name": "증시",
    "items": [
     {
-     "title": "증권가 \"올해 산타랠리, 코스피보다 코스닥 주목\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261222031451008",
+     "title": "제논, 코스닥 신규 상장…24일 거래 개시",
+     "link": "https://www.yna.co.kr/view/AKR20261222173700008",
      "source": "연합뉴스",
      "outlets": 1,
-     "time": "2026-12-22T00:20:35.000Z"
+     "time": "2026-12-22T09:48:24.000Z"
     },
     {
-     "title": "한화운용, 'PLUS 미국나스닥100' ETF 신규 상장",
-     "link": "https://www.yna.co.kr/view/AKR20261222043200008",
+     "title": "상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모",
+     "link": "https://www.mk.co.kr/news/stock/12240669",
+     "source": "매일경제 · 연합뉴스",
+     "outlets": 2,
+     "time": "2026-12-22T09:43:45.000Z"
+    },
+    {
+     "title": "美 증시 올라도 힘 못받은 코스피…반도체 지수가 더 큰 영향",
+     "link": "https://www.hankyung.com/article/202612225564i",
+     "source": "한국경제",
+     "outlets": 1,
+     "time": "2026-12-22T07:30:10.000Z"
+    },
+    {
+     "title": "금융위, 생산적 금융 지역·중소기업 확대…국민성장펀드 40조원(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261222072251002",
      "source": "연합뉴스",
      "outlets": 1,
-     "time": "2026-12-22T00:18:12.000Z"
+     "time": "2026-12-22T05:37:22.000Z"
     },
     {
-     "title": "한투증권, LG생활건강 목표가↓…\"4분기 실적 기대치 하회 전망\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222030600008",
+     "title": "[경제스냅] 에잇퍼센트, 3개월 연속 흑자…RWA 등 신사업 확장",
+     "link": "https://www.yna.co.kr/view/AKR20261222155600002",
      "source": "연합뉴스",
      "outlets": 1,
-     "time": "2026-12-21T23:36:52.000Z"
-    },
-    {
-     "title": "이찬진 \"소형 단종레, 상장 의미없는 수준\"",
-     "link": "https://www.mk.co.kr/news/stock/12239584",
-     "source": "매일경제",
-     "outlets": 1,
-     "time": "2026-12-21T08:43:51.000Z"
-    },
-    {
-     "title": "“앤트로픽·메타·마이크론, 내년 美증시 주도주” [오늘 나온 보고서]",
-     "link": "https://www.mk.co.kr/news/stock/12240092",
-     "source": "매일경제",
-     "outlets": 1,
-     "time": "2026-12-22T01:50:13.000Z"
+     "time": "2026-12-22T07:40:02.000Z"
     }
    ]
   },
@@ -516,39 +516,39 @@
    "name": "부동산",
    "items": [
     {
-     "title": "신동아건설, 아파트 리모델링 시장 진출…연 5000억 수주 목표",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03348886645681144",
-     "source": "이데일리 · 매일경제",
+     "title": "외국인 부동산 위법 의심 543건 적발",
+     "link": "https://www.hankyung.com/article/2026122259991",
+     "source": "한국경제 · 연합뉴스",
      "outlets": 2,
-     "time": "2026-12-22T01:32:19.000Z"
+     "time": "2026-12-22T08:30:25.000Z"
     },
     {
-     "title": "엘리베이터 교체에만 95억…초고층 아파트의 불편한 진실",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03522726645681144",
-     "source": "이데일리",
-     "outlets": 1,
-     "time": "2026-12-22T02:12:21.000Z"
-    },
-    {
-     "title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
-     "link": "https://www.mk.co.kr/news/stock/12239598",
+     "title": "공공기관 2차 이전 발표 D-1…‘한은 기대감’에 세종 부동산 시장 ‘들썩’",
+     "link": "https://www.mk.co.kr/news/realestate/12240467",
      "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-21T08:57:08.000Z"
+     "time": "2026-12-22T07:48:42.000Z"
     },
     {
-     "title": "연 4.5% 민생지킴크레딧 신설…버팀목 전세대출 요건 완화 [2027년 경제정책방향]",
-     "link": "https://www.mk.co.kr/news/economy/12240073",
+     "title": "“집값 그대로인데 세금은 더, 나만 억울해?”…5년간 종부세 5조 넘게 는다는데",
+     "link": "https://www.mk.co.kr/news/economy/12240316",
      "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-22T01:33:44.000Z"
+     "time": "2026-12-22T05:52:41.000Z"
     },
     {
-     "title": "송파미성아파트 768세대로 재건축…신당10구역 1천388세대 공급도",
-     "link": "https://www.yna.co.kr/view/AKR20261221144100004",
-     "source": "연합뉴스",
+     "title": "만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능",
+     "link": "https://www.hankyung.com/article/2026122261081",
+     "source": "한국경제",
      "outlets": 1,
-     "time": "2026-12-22T01:00:12.000Z"
+     "time": "2026-12-22T09:05:40.000Z"
+    },
+    {
+     "title": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소'",
+     "link": "https://www.hankyung.com/article/2026122260081",
+     "source": "한국경제",
+     "outlets": 1,
+     "time": "2026-12-22T08:31:07.000Z"
     }
    ]
   },
@@ -557,39 +557,39 @@
    "name": "산업·기업",
    "items": [
     {
-     "title": "GS건설, 포스코이앤씨와 5719억원 규모 필리핀 도로 건설공사 공동 수주",
-     "link": "https://www.mk.co.kr/news/realestate/12240064",
+     "title": "2026 자동차인 혁신상에 현대차그룹 박민우 사장",
+     "link": "https://www.yna.co.kr/view/AKR20261222149400003",
+     "source": "연합뉴스 · 매일경제",
+     "outlets": 2,
+     "time": "2026-12-22T10:00:01.000Z"
+    },
+    {
+     "title": "포스코퓨처엠, 국내 첫 LFP 양극재 양산품 출하",
+     "link": "https://www.hankyung.com/article/2026122261521",
+     "source": "한국경제 · 연합뉴스",
+     "outlets": 2,
+     "time": "2026-12-22T08:39:33.000Z"
+    },
+    {
+     "title": "에프앤가이드, 글로벌 RWA 플랫폼 플룸과 맞손…'지수 토큰화' 기술검증 추진",
+     "link": "https://www.hankyung.com/article/202612225528i",
+     "source": "한국경제 · 연합뉴스",
+     "outlets": 2,
+     "time": "2026-12-22T06:12:45.000Z"
+    },
+    {
+     "title": "중소기업계가 뽑은 2027년 사자성어 ‘봉산개도(逢山開道)’",
+     "link": "https://www.mk.co.kr/news/business/12240312",
      "source": "매일경제 · 연합뉴스",
      "outlets": 2,
-     "time": "2026-12-22T01:30:35.000Z"
+     "time": "2026-12-22T05:47:59.000Z"
     },
     {
-     "title": "통상본부장, USTR 대표 만나 15% 관세합의 유지 요청",
-     "link": "https://www.yna.co.kr/view/AKR20261222081700003",
+     "title": "삼성전자 하반기 성과급, 메모리 100%…모바일·TV는 25%(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261222074551003",
      "source": "연합뉴스",
      "outlets": 1,
-     "time": "2026-12-22T02:05:55.000Z"
-    },
-    {
-     "title": "산업부, 지역순회 카라반으로 40억달러 외국인 투자수요 발굴",
-     "link": "https://www.yna.co.kr/view/AKR20261222050100003",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-22T02:00:06.000Z"
-    },
-    {
-     "title": "무역장벽 돌파구 함께 찾는다…산업부, 민관합동 협의회",
-     "link": "https://www.yna.co.kr/view/AKR20261222067700003",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-22T02:00:04.000Z"
-    },
-    {
-     "title": "서울 신혼부부에 8년간 이자 총 4420억 지원…향후 토스뱅크서도 대출",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03539126645681144",
-     "source": "이데일리",
-     "outlets": 1,
-     "time": "2026-12-22T02:15:03.000Z"
+     "time": "2026-12-22T06:28:06.000Z"
     }
    ]
   },
@@ -598,39 +598,39 @@
    "name": "해외",
    "items": [
     {
-     "title": "암참, 신임 이사회 의장에 마크 리 애플코리아 사장",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03421046645681144",
-     "source": "이데일리 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-22T01:53:38.000Z"
-    },
-    {
-     "title": "앤트로픽, 나스닥100 편입 첫날 한때 12% 급락",
-     "link": "https://www.yna.co.kr/view/AKR20261222015100009",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-21T22:05:50.000Z"
-    },
-    {
-     "title": "트럼프 끝까지 치켜세운 미 하원의장…의회 견제 기능 약화엔 “유권자 뜻”",
-     "link": "https://www.mk.co.kr/news/world/12240114",
-     "source": "매일경제",
-     "outlets": 1,
-     "time": "2026-12-22T02:09:47.000Z"
-    },
-    {
-     "title": "'SBI 日고배당주 토큰펀드' 래핑토큰 ‘fJX’, 솔라나 디파이에 도입",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03466966645681144",
+     "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"경영진 감독 실패\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01685926645681472",
      "source": "이데일리",
      "outlets": 1,
-     "time": "2026-12-22T02:00:04.000Z"
+     "time": "2026-12-22T19:24:15.000Z"
     },
     {
-     "title": "트럼프 집안에도 ‘나치당원’ 있었다…먼 친척 2명 가입 기록 확인",
-     "link": "https://www.mk.co.kr/news/world/12240074",
+     "title": "“한국·일본은 15%, 중국은 100%”…트럼프, 무연탄 관세 차등 적용",
+     "link": "https://www.mk.co.kr/news/world/12240715",
      "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-22T01:34:05.000Z"
+     "time": "2026-12-22T11:44:28.000Z"
+    },
+    {
+     "title": "서학 초고수들, 엔비디아 하루만에 '팔자'…나스닥100 상승 추종에 베팅",
+     "link": "https://www.hankyung.com/article/202612225239i",
+     "source": "한국경제",
+     "outlets": 1,
+     "time": "2026-12-22T05:09:31.000Z"
+    },
+    {
+     "title": "유럽·중남미 잠식한 중국차…현대차그룹, 美·인도서만 '관세장벽' 덕에 선방",
+     "link": "https://www.hankyung.com/article/2026122261451",
+     "source": "한국경제",
+     "outlets": 1,
+     "time": "2026-12-22T09:18:13.000Z"
+    },
+    {
+     "title": "나스닥100 입성한 날, 앤트로픽 출렁",
+     "link": "https://www.mk.co.kr/news/stock/12240618",
+     "source": "매일경제",
+     "outlets": 1,
+     "time": "2026-12-22T08:44:37.000Z"
     }
    ]
   }
@@ -683,37 +683,37 @@
    {
     "title": "KTX울산역세권 첫 힐스테이트… ‘힐스테이트 울산역리버포레’ 21일 청약 돌입",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ScjZGTVNYVm1QdklQazB1ZEVqMDNTeE9FdXBkNDZCcmxoMkliald1N3IxSXpaS3FjblByZmZhOXMtSThaOFc4Z0VCdU5MWmRNU0l4RUwzUkNkU3RVYVZsUFBn?oc=5",
-    "source": "이코노미스트 · 파이낸셜뉴스 · 리얼캐스트 · 울산제일일보 · 이데일리 · 한국건설경제뉴스",
-    "outlets": 6,
+    "source": "이코노미스트 · 파이낸셜뉴스 · 국토일보 · 리얼캐스트 · 울산제일일보 · 이데일리 · 한국건설경제뉴스",
+    "outlets": 7,
     "time": "2026-12-21T02:33:00.000Z"
-   },
-   {
-    "title": "힐스테이트 울산역리버포레, 견본주택 개관…분양 돌입",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Nm15SU1XSGR3UHBPWlEzd1FzSmdZQi1rNVpiMldpc29KUk9QRTl2MHFOZVlzRGFUSHNEWFgtT1R1aHg3ZEhzWEFITGNBWS13cjMwa0FfS0FEZDhqYVBHcEFMdTh0U2pzWS1kRA?oc=5",
-    "source": "경상일보 · 헤럴드경제 · 브릿지경제 · 뉴스락",
-    "outlets": 4,
-    "time": "2026-12-17T15:00:00.000Z"
    },
    {
     "title": "‘힐스테이트 울산역리버포레’, 오늘 아파트 1순위 청약 접수",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9naC1QLV9YekYxQURwOWJRSmM1QjVzUGhZU2xJSzZVNmZEMVdZYVZCNVFualNzRjNUYWtpbkUtQmdmVzdocEJrY2hMZ0c0Ymx0VHNTVXZ3?oc=5",
-    "source": "헤럴드경제 · 헤럴드경제 미주판 · 울산시민신문",
-    "outlets": 3,
+    "source": "헤럴드경제 · 헤럴드경제 미주판 · 울산시민신문 · 동아일보",
+    "outlets": 4,
     "time": "2026-12-22T00:25:18.000Z"
    },
    {
-    "title": "울산 옛 홈플러스 부지에 42층 아파트 건립안 조건부 통과",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DQnY3ZklUUVR4eEw5X3REVEg0YWp2N1liVy1lQUdZeXJ2aWNTYmZSU3F4enM4amVHXzVEdnMwTmZSLWJCa0NibnJpdV9sQkRtTHl5RXUyZmRDdFHSAWBBVV95cUxNcDBOR0lnOG9yQXlidUN4enpXMVAyU0JpVUFyaHZYUDlMM1MwMTE2Z2FTMzJXaHh2SXlVMUtVUlJBWk5VMVJZdVZ2TG1nQm9LSk5mbk5zcmpFOU4yTTdOcWk?oc=5",
-    "source": "연합뉴스 · Dosya Haber",
-    "outlets": 2,
-    "time": "2026-12-16T00:00:03.000Z"
+    "title": "현대엔지니어링, ‘힐스테이트 울산역리버포레’ 18일 견본주택 개관",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44eW8wTUNXLW5TaXUtajdMWU1iMEZCOVlyVzNaaEFwS3MxcXVaNHZQaEVkeUliWFRtdE9udTZuTzA5SGZSZVpHODdRNkVUUWUxY2xrVDE5LXYyR3pSVng2SXZCZWNuT3pGWmlIWHBpTWNZcE0?oc=5",
+    "source": "대한경제 · 경상일보 · 헤럴드경제 · 브릿지경제",
+    "outlets": 4,
+    "time": "2026-12-17T20:00:27.000Z"
    },
    {
-    "title": "울산 여고생 아파트 투신…\"학교폭력 괴로웠다\" 유서",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIeFk3TXRZMTA2Wmd0XzN4bHFQWGlGbXFhQVNtamZGOV9ySG5NVXRPOFNoMVZLWEVyR3pvMV9GdlM3RFNxaWE5Y2JDNnBYMzB2Tlh3QQ?oc=5",
-    "source": "JTBC",
+    "title": "울산 공동주택 2,600세대 건축심의 ‘조건부 통과’",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OdUNDbnRvbmFKLW5hZTYzb3BSY1loZjFDWHZQQVBKV01sNzdsVkFFQldQR3pUa05Zay1XaXBQX3ZkdDJfejJzQTlOWnFFUUZ6Y1lwZ3dPc0ZaY21lV2tRQng5N2UwdEs5NHfSAW5BVV95cUxQSjNQR0tzZjZkWko0OGlfTlJXdFVGcC1KRFU2VmZpVTZyZVJjaXAzd2t5alZiSmM5Q0F1cE5WMllJeXlZc2gwWWdlWWRzeFhCV3VpTUNOZnVVeVRXdkVJQnptc2F5bUV1WmwteW40UQ?oc=5",
+    "source": "울산매일 · 울산종합일보",
+    "outlets": 2,
+    "time": "2026-12-16T10:18:13.000Z"
+   },
+   {
+    "title": "힐스테이트 울산역리버포레 436가구 분양…부산·경남도 1순위",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KU010dV96VmhMZ0pXSzFmUUtYWmRfdlhIaS1iOEZEdE1tMzhNSGxuYlpONGtyeDJCR2o2VnItLS1GZnl5ZkcwQUtqYlIwaUQ4dHfSAVNBVV95cUxQb3dKN2VVblk1a2JlMFhLWTQ2SDl4bnRjTzBpa25rU24yeWtoN2xwY2VzeE91bEFGbGt6dWl3WGhjTnhQUWJQazd6aUdYT09EUUhLVQ?oc=5",
+    "source": "서울경제",
     "outlets": 1,
-    "time": "2026-12-20T17:24:05.000Z"
+    "time": "2026-12-22T08:52:35.000Z"
    },
    {
     "title": "대우건설 부산 괴정역 푸르지오 분양…울산 등 1순위",
@@ -723,7 +723,7 @@
     "time": "2026-12-19T01:50:38.000Z"
    },
    {
-    "title": "\"울산 국평 10억 시대 열리나 \"…야음동 옛 홈플러스 부지 42층 주상복합",
+    "title": "\"울산 국평 10억 시대 열리나 \"…야음동 옛 홈플러스 부지 42층 아파트 개발",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Sc3pRb0N4dDN3a2FXelQtc3BDcDlkOEFvUzFCdUVUVklUWkUtTWY2c2xPQTh4WklvQzFMc25BOTNJYXpKT0JWdjdqRXZ1NS1FQUxNNmhCYnB3OGFnTUJPVlRfVm5rQUNFX0FHMjhDdjcxajRUTEZsOEk2Q2tGWHfSAXNBVV95cUxPVFlHS25jQnFuaGFSay1ISXFCc251MFNQNlZsN3ExY2ZIeHRPS1Z3REZnWTNQZTE5NG00SE4wdnhxV18yZC1pNU9WeExhbEFTeTB5ejY1RHF3NDE1ZHBqd2NVcWNuQk1IQUk2T3RwRVBaTTk4?oc=5",
     "source": "땅집고",
     "outlets": 1,
@@ -751,6 +751,16 @@
    ],
    "zones": [
     {
+     "name": "남구 B-07구역 (동서오거리)",
+     "type": "재개발",
+     "stage": "사업시행인가",
+     "date": "2026-11-27",
+     "src": "고시",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=55182&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "stageIndex": 5
+    },
+    {
      "name": "남구 B-02구역",
      "type": "재개발",
      "stage": null,
@@ -758,7 +768,19 @@
      "src": "고시",
      "status": "해제 추진",
      "note": "정비예정구역 해제 주민공람",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54904&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
      "stageIndex": -1
+    },
+    {
+     "name": "양지아파트",
+     "type": "가로주택정비",
+     "stage": "조합설립",
+     "date": "2026-11-06",
+     "src": "고시",
+     "note": "소규모재건축 → 가로주택정비로 전환",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54974&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "stageIndex": 3
     },
     {
      "name": "남구 C-03구역",
@@ -768,15 +790,19 @@
      "src": "기사",
      "status": "지연",
      "note": "상가 문제로 사업 지연",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=55034&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
      "stageIndex": -1
     },
     {
-     "name": "남구 B-07구역 (동서오거리)",
+     "name": "중구 복산1구역",
      "type": "재개발",
-     "stage": "사업시행인가",
-     "date": "2026-10-30",
+     "stage": "추진위",
+     "date": "2026-10-12",
      "src": "고시",
-     "stageIndex": 5
+     "note": "861세대",
+     "link": "https://eminwon.junggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=37078&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "stageIndex": 2
     },
     {
      "name": "동구 D-01구역",
@@ -786,6 +812,8 @@
      "src": "고시",
      "status": "취소",
      "note": "조합설립추진위원회 승인 취소",
+     "link": "https://eminwon.donggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=28449&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
      "stageIndex": -1
     },
     {
@@ -813,47 +841,25 @@
      "stageIndex": 0
     },
     {
-     "name": "남구 신정1구역",
-     "type": "재개발",
-     "stage": "구역지정",
-     "date": "2026-08-27",
-     "src": "고시",
-     "stageIndex": 1
-    },
-    {
      "name": "중구 대하아파트",
      "type": "가로주택정비",
      "stage": "조합설립",
      "date": "2026-08-24",
      "src": "고시",
      "note": "조합설립 변경인가",
+     "link": "https://eminwon.junggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=36742&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
      "stageIndex": 3
     },
     {
-     "name": "중구 복산1구역",
+     "name": "중구 유곡1구역",
      "type": "재개발",
-     "stage": "구역지정",
-     "date": "2026-06-18",
+     "stage": "추진위",
+     "date": "2026-04-13",
      "src": "고시",
-     "note": "861세대",
-     "stageIndex": 1
-    },
-    {
-     "name": "양지아파트",
-     "type": "가로주택정비",
-     "stage": null,
-     "date": "2026-04-24",
-     "src": "기사",
-     "note": "소규모재건축 → 가로주택정비로 전환",
-     "stageIndex": -1
-    },
-    {
-     "name": "동구 C-04구역",
-     "type": "재건축",
-     "stage": "구역지정",
-     "date": "2026-04-14",
-     "src": "기사",
-     "stageIndex": 1
+     "note": "1,246세대",
+     "link": "https://eminwon.junggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=35890&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "stageIndex": 2
     },
     {
      "name": "중구 학성동",
@@ -862,6 +868,7 @@
      "date": "2026-03-22",
      "src": "기사",
      "note": "10년 만에 재추진",
+     "link": "https://eminwon.junggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=35592&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
      "stageIndex": -1
     },
     {
@@ -881,6 +888,7 @@
      "src": "고시",
      "status": "표류",
      "note": "20년 표류 후 정상화 추진 (정비계획 변경)",
+     "link": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=642578",
      "stageIndex": 1
     },
     {
@@ -890,16 +898,44 @@
      "date": "2025-12-18",
      "src": "고시",
      "note": "소규모주택정비 관리계획 승인",
+     "link": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=637982",
      "stageIndex": 1
     },
     {
-     "name": "중구 유곡1구역",
+     "name": "중구 B-04구역 (교동)",
      "type": "재개발",
-     "stage": "구역지정",
-     "date": "2025-11-27",
+     "stage": "관리처분",
+     "date": "2025-12-15",
      "src": "고시",
-     "note": "1,246세대",
-     "stageIndex": 1
+     "note": "편입 토지 세목 변경 고시",
+     "link": "https://eminwon.junggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=34953&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "latestNews": {
+      "title": "울산 중구 B-04 재개발구역에 '방범카메라'…500만 화소",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ETThSc2JMX2g2UlJYRUxKeHYzckdnakt6Si1iYVJuRGxWd0k5d3ZUMm4wY2xsLXF2MnM5QXZ1WnpxVFlOZEpwQ09qZXlRYXRJVDBWdHVnaU5uY3NaV2FtUtIBeEFVX3lxTFBEYjdkc1ZrRmFJSGNEUzRHRHN4MFVmdGZ1X0I1NTg4cmp4a1hqalg0d0FTdk5MTHR2dXN6QVVEc2V2NHI4V2piVWVqcDdLOWZwYlVacFVMYW1wSmVzNDNXTDUxVDUtbVlVU01Gd2RsU0VDa0pveUdsdw?oc=5",
+      "time": "2026-12-16T06:03:28.000Z"
+     },
+     "stageIndex": 6
+    },
+    {
+     "name": "동구 C-04구역",
+     "type": "재건축",
+     "stage": "추진위",
+     "date": "2025-11-06",
+     "src": "고시",
+     "link": "https://eminwon.donggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=26697&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "stageIndex": 2
+    },
+    {
+     "name": "남구 신정1구역",
+     "type": "재개발",
+     "stage": "추진위",
+     "date": "2025-10-24",
+     "src": "고시",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=51104&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "stageIndex": 2
     },
     {
      "name": "중구 우정1구역",
@@ -917,28 +953,27 @@
      "date": "2025-08-18",
      "src": "고시",
      "note": "부분준공",
+     "link": "https://eminwon.junggu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=34187&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
      "stageIndex": 8
-    },
-    {
-     "name": "중구 B-04구역 (교동)",
-     "type": "재개발",
-     "stage": "사업시행인가",
-     "date": "2025-07-14",
-     "src": "고시",
-     "note": "편입 토지 세목 변경 고시",
-     "latestNews": {
-      "title": "울산 중구 B-04 재개발구역에 '방범카메라'…500만 화소",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ETThSc2JMX2g2UlJYRUxKeHYzckdnakt6Si1iYVJuRGxWd0k5d3ZUMm4wY2xsLXF2MnM5QXZ1WnpxVFlOZEpwQ09qZXlRYXRJVDBWdHVnaU5uY3NaV2FtUtIBeEFVX3lxTFBEYjdkc1ZrRmFJSGNEUzRHRHN4MFVmdGZ1X0I1NTg4cmp4a1hqalg0d0FTdk5MTHR2dXN6QVVEc2V2NHI4V2piVWVqcDdLOWZwYlVacFVMYW1wSmVzNDNXTDUxVDUtbVlVU01Gd2RsU0VDa0pveUdsdw?oc=5",
-      "time": "2026-12-16T06:03:28.000Z"
-     },
-     "stageIndex": 5
     },
     {
      "name": "남구 C-02구역 (삼호주공)",
      "type": "재건축",
-     "stage": "관리처분",
-     "date": "2025-05-27",
+     "stage": "준공",
+     "date": "2025-07-18",
      "src": "고시",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=50293&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
+     "stageIndex": 8
+    },
+    {
+     "name": "남구 B-14구역 (송화3)",
+     "type": "재개발",
+     "stage": "관리처분",
+     "date": "2025-04-07",
+     "src": "고시",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=49292&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
      "stageIndex": 6
     },
     {
@@ -949,6 +984,8 @@
      "src": "고시",
      "status": "취소",
      "note": "조합설립인가 취소",
+     "link": "https://eminwon.bukgu.ulsan.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=40518&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "auto": true,
      "stageIndex": -1
     },
     {
@@ -958,6 +995,7 @@
      "date": "2025-01-23",
      "src": "고시",
      "note": "정비계획 변경",
+     "link": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=612034",
      "stageIndex": 1
     },
     {
@@ -968,17 +1006,110 @@
      "src": "고시",
      "note": "조합설립 변경인가",
      "stageIndex": 3
-    },
-    {
-     "name": "남구 B-14구역 (송화3)",
-     "type": "재개발",
-     "stage": "사업시행인가",
-     "date": "2024-03-26",
-     "src": "고시",
-     "stageIndex": 5
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "date": "2026-11-27",
+     "no": "울산광역시 남구",
+     "seq": "남구-55182",
+     "title": "남구 B-07구역 주택재개발정비사업 사업시행계획인가 공시송달 공고",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=55182&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": "사업시행인가",
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-27",
+     "no": "울산광역시 남구",
+     "seq": "남구-55178",
+     "title": "남구B-07구역 주택재개발정비사업 사업시행계획인가를 위한 주민공람 재공...",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=55178&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": null,
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-13",
+     "no": "울산광역시 남구",
+     "seq": "남구-54904",
+     "title": "공고 건의[남구 B-02구역 재개발 정비예정구역 해제 주민공람]",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54904&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": null,
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-13",
+     "no": "울산광역시 남구",
+     "seq": "남구-55034",
+     "title": "남구 C-03구역 주택재건축정비사업 정비계획(변경)수립(안) 주민공람 공...",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=55034&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": null,
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-06",
+     "no": "울산광역시 남구",
+     "seq": "남구-54974",
+     "title": "『양지아파트 가로주택정비사업』 조합설립변경인가(구역계확장) 정정고시",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54974&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": "조합설립",
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-06",
+     "no": "울산광역시 남구",
+     "seq": "남구-54968",
+     "title": "공시송달 공고(남구 B-07구역 주택재개발정비사업 사업시행계획인가)",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54968&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": "사업시행인가",
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-06",
+     "no": "울산광역시 남구",
+     "seq": "남구-54969",
+     "title": "공시송달 공고(남구 C-03구역 주택재건축정비사업 정비계획(변경)수립(안...",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54969&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": null,
+     "unknownZone": false
+    },
+    {
+     "date": "2026-11-05",
+     "no": "울산광역시 고시 제2026-204호",
+     "seq": "645240",
+     "title": "청량상남지구 주거환경개선사업 정비구역 지정 및 정비계획 결정(변경) 고시",
+     "link": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=645240",
+     "stage": "구역지정",
+     "src": "토지이음",
+     "unknownZone": true
+    },
+    {
+     "date": "2026-10-30",
+     "no": "울산광역시 남구",
+     "seq": "남구-54886",
+     "title": "남구 B-07구역 주택재개발정비사업 사업시행계획인가 공시송달 공고",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54886&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": "사업시행인가",
+     "unknownZone": false
+    },
+    {
+     "date": "2026-10-30",
+     "no": "울산광역시 남구",
+     "seq": "남구-54896",
+     "title": "남구 C-03구역 주택재건축정비사업 정비계획변경 수립안 주민공람 공시송달...",
+     "link": "https://eminwon.ulsannamgu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=54896&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_se_code=01,02,03,04,05&list_gubun=A",
+     "src": "남구 고시공고",
+     "stage": null,
+     "unknownZone": false
+    }
+   ],
    "news": [
     {
      "title": "울산 중구 B-04 재개발구역에 '방범카메라'…500만 화소",
@@ -1039,11 +1170,11 @@
      "tags": []
     },
     {
-     "title": "울산시, 재개발·재건축 정책 재정비…2030 주거환경정비계획 변경 추진",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80U3JjOXlpa0d1UEpOakY4NTJrZVBvXzFQSi00bTh1djQxTEh3NTdTRWx1TDdzbjdqTjNPTkQwZ0pRYzVGMG5QeHdxb09ZZ19VVEdCZUdFdmw1UDhEOVhsa2w0anQyQQ?oc=5",
-     "source": "잉크뉴스",
-     "outlets": 1,
-     "time": "2026-10-28T07:00:00.000Z",
+     "title": "울산시, 재개발·재건축 기준 완화 추진",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMmxMc3BTQ0tvZzg5Z2lUa25XZXprc1dQZlFjaDA0ejRTZGlVZFYyY2Z3YzZ3WDNJQ04xUjc2X1NJTUdnNFRzQVM5MmY0MDJ6cXBxSjhGbzU4czA?oc=5",
+     "source": "KBS 뉴스 · 잉크뉴스",
+     "outlets": 2,
+     "time": "2026-11-02T08:00:00.000Z",
      "tags": []
     }
    ],
@@ -1052,11 +1183,5 @@
  },
  "events": [],
  "notes": [],
- "warnings": [
-  "한국경제(industry): HTTP 403",
-  "한국경제(macro): HTTP 403",
-  "한국경제(market): HTTP 403",
-  "한국경제(global): HTTP 403",
-  "한국경제(realestate): HTTP 403"
- ]
+ "warnings": []
 }
