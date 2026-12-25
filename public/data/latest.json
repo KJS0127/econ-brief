@@ -1,8 +1,8 @@
 {
  "date": "2026-12-25",
  "weekday": "금",
- "generatedAt": "2026-12-24T20:18:56.363Z",
- "indicatorsAt": "2026-12-24T21:45:21.387Z",
+ "generatedAt": "2026-12-25T00:42:25.668Z",
+ "indicatorsAt": "2026-12-25T00:42:25.668Z",
  "top": [
   {
    "title": "SK그룹, 이웃사랑 성금 400억 기탁",
@@ -35,20 +35,20 @@
    "digits": 1,
    "isRate": false,
    "upIsBad": true,
-   "value": 1333.050048828125,
-   "prev": 1336.3299560546875,
-   "change": -3.2799072265625,
-   "pct": -0.2454414204891381,
-   "date": "2026-12-24",
-   "asOf": "2026-12-24T21:44:31.000Z",
+   "value": 1333.0699462890625,
+   "prev": 1336.25,
+   "change": -3.1800537109375,
+   "pct": -0.23798343954630494,
+   "date": "2026-12-25",
+   "asOf": "2026-12-25T00:34:10.000Z",
    "spark": [
-    1353.2,
     1338.8,
     1347,
     1342.4,
     1331.51,
     1336.33,
-    1333.05
+    1336.25,
+    1333.0699
    ],
    "alert": false
   },
@@ -242,18 +242,18 @@
    "isRate": false,
    "upIsBad": true,
    "value": 820.8999633789062,
-   "prev": 827.1548271179199,
-   "change": -6.254863739013672,
-   "pct": -0.7561901997003002,
-   "date": "2026-12-24",
-   "asOf": "2026-12-24T21:43:09.000Z",
+   "prev": 825.760555267334,
+   "change": -4.860591888427734,
+   "pct": -0.5886200130804448,
+   "date": "2026-12-25",
+   "asOf": "2026-12-25T00:38:07.000Z",
    "spark": [
-    828.7272,
     834.3915,
     829.0528,
     830.4572,
     823.4334,
     827.1548,
+    825.7606,
     820.9
    ],
    "alert": false
@@ -266,20 +266,20 @@
    "digits": 2,
    "isRate": false,
    "upIsBad": true,
-   "value": 199.87855291689092,
-   "prev": 199.29754774345065,
-   "change": 0.5810051734402748,
-   "pct": 0.29152650397293606,
-   "date": "2026-12-24",
-   "asOf": "2026-12-24T21:44:31.000Z",
+   "value": 199.6211368103507,
+   "prev": 199.2856232591163,
+   "change": 0.335513551234385,
+   "pct": 0.16835813128282798,
+   "date": "2026-12-25",
+   "asOf": "2026-12-25T00:34:10.000Z",
    "spark": [
-    200.1209,
     201.6391,
     199.6659,
     200.2028,
     198.5787,
     199.2975,
-    199.8786
+    199.2856,
+    199.6211
    ],
    "alert": false
   },
@@ -321,7 +321,7 @@
    "change": -0.305999755859375,
    "pct": -0.2876748594135085,
    "date": "2026-12-24",
-   "asOf": "2026-12-24T21:35:18.000Z",
+   "asOf": "2026-12-24T23:04:34.000Z",
    "spark": [
     106.62,
     106.05,
@@ -331,7 +331,9 @@
     106.37,
     106.064
    ],
-   "alert": false
+   "alert": false,
+   "stale": true,
+   "latestDate": "2026-12-25"
   },
   {
    "id": "vix",
@@ -368,20 +370,20 @@
    "digits": 0,
    "isRate": false,
    "upIsBad": false,
-   "value": 48453.609375,
-   "prev": 46998.78515625,
-   "change": 1454.82421875,
-   "pct": 3.095450688594095,
-   "date": "2026-12-24",
-   "asOf": "2026-12-24T21:45:16.000Z",
+   "value": 49192.8515625,
+   "prev": 48453.609375,
+   "change": 739.2421875,
+   "pct": 1.5256700110382644,
+   "date": "2026-12-25",
+   "asOf": "2026-12-25T00:40:46.000Z",
    "spark": [
-    45702.8281,
     47046.8398,
     46406.3281,
     44984.3203,
     47983.5195,
     46998.7852,
-    48453.6094
+    48453.6094,
+    49192.8516
    ],
    "alert": false
   },
@@ -442,6 +444,13 @@
    "name": "거시·금리",
    "items": [
     {
+     "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261224142951002",
+     "source": "연합뉴스 · 한국경제",
+     "outlets": 2,
+     "time": "2026-12-24T10:40:35.000Z"
+    },
+    {
      "title": "한은 노조, 본점 세종 이전 국정조사 요구…“결정 과정 밝혀야”",
      "link": "https://www.mk.co.kr/news/economy/12242320",
      "source": "매일경제 · 연합뉴스",
@@ -468,13 +477,6 @@
      "source": "매일경제 · 연합뉴스",
      "outlets": 2,
      "time": "2026-12-24T12:13:55.000Z"
-    },
-    {
-     "title": "갑질 논란 이해욱 DL그룹 회장, 이사회서 사과…조치 수용키로",
-     "link": "https://www.yna.co.kr/view/AKR20261224115200003",
-     "source": "연합뉴스 · 매일경제",
-     "outlets": 2,
-     "time": "2026-12-24T06:13:38.000Z"
     }
    ]
   },
@@ -483,25 +485,11 @@
    "name": "증시",
    "items": [
     {
-     "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261224142951002",
-     "source": "연합뉴스 · 한국경제",
-     "outlets": 2,
-     "time": "2026-12-24T10:40:35.000Z"
-    },
-    {
      "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
      "link": "https://www.mk.co.kr/news/stock/12242371",
      "source": "매일경제 · 연합뉴스",
      "outlets": 2,
      "time": "2026-12-24T07:09:08.000Z"
-    },
-    {
-     "title": "[美특징주]스페이스X, 2027년 엔비디아 칩 2500억 달러 구매설…개장 전 주가 엇갈려",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=05451366645681800",
-     "source": "이데일리 · 한국경제",
-     "outlets": 2,
-     "time": "2026-12-24T12:44:04.000Z"
     },
     {
      "title": "거래소, 21개 증권사와 내년 파생상품 시장조성계약 체결",
@@ -516,6 +504,20 @@
      "source": "이데일리",
      "outlets": 1,
      "time": "2026-12-24T17:59:03.000Z"
+    },
+    {
+     "title": "성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?",
+     "link": "https://www.hankyung.com/article/202612240972i",
+     "source": "한국경제",
+     "outlets": 1,
+     "time": "2026-12-24T23:30:05.000Z"
+    },
+    {
+     "title": "[오늘장 특징주]델, 포드, 엔비디아",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01364486645682128",
+     "source": "이데일리",
+     "outlets": 1,
+     "time": "2026-12-24T22:31:17.000Z"
     }
    ]
   },
@@ -524,18 +526,25 @@
    "name": "부동산",
    "items": [
     {
-     "title": "\"2030년대 초반까지 공급 부족\"…전문가가 꼽은 유망 지역",
-     "link": "https://www.hankyung.com/article/202612086775i",
-     "source": "한국경제 · 연합뉴스",
-     "outlets": 2,
-     "time": "2026-12-24T08:30:01.000Z"
-    },
-    {
      "title": "“집 밖에 나갈 이유가 없네”…아이스링크 품은 ‘디에이치 반포124’ 가보니",
      "link": "https://www.mk.co.kr/news/realestate/12242251",
      "source": "매일경제",
      "outlets": 1,
      "time": "2026-12-24T05:48:52.000Z"
+    },
+    {
+     "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+     "link": "https://www.yna.co.kr/view/AKR20261224133300003",
+     "source": "연합뉴스",
+     "outlets": 1,
+     "time": "2026-12-24T21:01:01.000Z"
+    },
+    {
+     "title": "오래된 아파트일수록 CCTV 적다…신축·구축 격차 뚜렷",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01312006645682128",
+     "source": "이데일리",
+     "outlets": 1,
+     "time": "2026-12-24T21:00:05.000Z"
     },
     {
      "title": "자산 불평등 요인 94%가 '부동산'… 주식 불려도 못 따라잡아",
@@ -550,13 +559,6 @@
      "source": "매일경제",
      "outlets": 1,
      "time": "2026-12-24T08:22:11.000Z"
-    },
-    {
-     "title": "서울 아파트 주간 매매가격 0.11%↓…3년8개월만에 최대폭",
-     "link": "https://www.yna.co.kr/view/AKR20261224076100003",
-     "source": "연합뉴스",
-     "outlets": 1,
-     "time": "2026-12-24T05:00:08.000Z"
     }
    ]
   },
@@ -586,18 +588,18 @@
      "time": "2026-12-24T08:00:53.000Z"
     },
     {
-     "title": "한화 건설부문, '서울형 친환경 공사장' 3개 부문 서울시장 표창",
-     "link": "https://www.hankyung.com/article/202612240103i",
-     "source": "한국경제 · 매일경제",
-     "outlets": 2,
-     "time": "2026-12-24T01:10:33.000Z"
+     "title": "경찰, 올해 관세사 시험 수석 합격자 'AI 부정행위' 의혹 수사",
+     "link": "https://www.yna.co.kr/view/AKR20261224170100004",
+     "source": "연합뉴스",
+     "outlets": 1,
+     "time": "2026-12-24T11:12:36.000Z"
     },
     {
-     "title": "이번엔 관세사 수석?…되풀이되는 'AI 부정행위' 의혹",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=05333286645681800",
-     "source": "이데일리",
+     "title": "빅테크가 줄 서서 사가는 AI기판…삼성전기·LG이노텍 주목할 이유 [반도체플러스]",
+     "link": "https://www.mk.co.kr/news/business/12242566",
+     "source": "매일경제",
      "outlets": 1,
-     "time": "2026-12-24T12:02:04.000Z"
+     "time": "2026-12-24T08:48:10.000Z"
     }
    ]
   },
@@ -611,6 +613,13 @@
      "source": "매일경제 · 한국경제",
      "outlets": 2,
      "time": "2026-12-24T08:40:53.000Z"
+    },
+    {
+     "title": "올해 S&P500 기업 자사주 매입 1.2조달러…사상 최대",
+     "link": "https://www.yna.co.kr/view/AKR20261225015800009",
+     "source": "연합뉴스",
+     "outlets": 1,
+     "time": "2026-12-24T23:28:56.000Z"
     },
     {
      "title": "'산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤[월스트리트in]",
@@ -632,13 +641,6 @@
      "source": "한국경제",
      "outlets": 1,
      "time": "2026-12-24T09:03:58.000Z"
-    },
-    {
-     "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
-     "link": "https://www.mk.co.kr/news/economy/12242401",
-     "source": "매일경제",
-     "outlets": 1,
-     "time": "2026-12-24T20:00:00.000Z"
     }
    ]
   }
@@ -649,22 +651,22 @@
     "id": "ulsan-apt",
     "name": "울산 아파트 실거래가지수",
     "kind": "index",
-    "month": "202609",
-    "prevMonth": "202608",
-    "value": 100.3,
+    "month": "202610",
+    "prevMonth": "202609",
+    "value": 100,
     "unit": "2026.06=100",
     "spark": [
-     99.5,
-     100,
+     99.9,
      99.6,
      100,
-     100,
-     100.2,
-     100.3
+     100.1,
+     100.1,
+     100.1,
+     100
     ],
-    "mom": 0.09980039920159114,
-    "yoy": 2.556237218813906,
-    "nationMom": 0.5940594059405885
+    "mom": -0.09990009990009421,
+    "yoy": 1.5228426395939088,
+    "nationMom": 0.6896551724137958
    },
    {
     "id": "ulsan-land",
@@ -691,8 +693,8 @@
    {
     "title": "현대엔지니어링, '힐스테이트 울산역리버포레' 12월 18일 견본주택 오픈 - KTX울산역세권 입지로 광역교통 우수, 태화강·무학산 조망(일부 제외) 등 쾌적성 높아 최고 40층, 웰니스 커뮤니티, 울산 최초 육아종합지원센터 등 상징성·편의성 높여",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tckliRXZSajRPX2ZITFZ0c1lUMmZCWWpWODFjZXhzZ2ZfUjR0Y19BcC1pU2JRZFRPenVTMmhwcEwyT2cyQlg4T2xCTWgxMG9FZG9mekgzT2M0NjhaWU5tbzhWZlZ0RVE?oc=5",
-    "source": "한겨레 · 이코노미스트 · 국토일보",
-    "outlets": 3,
+    "source": "한겨레 · 이코노미스트",
+    "outlets": 2,
     "time": "2026-12-24T08:15:00.000Z"
    },
    {
@@ -701,6 +703,13 @@
     "source": "헤럴드경제 · 헤럴드경제 미주판",
     "outlets": 2,
     "time": "2026-12-22T00:25:18.000Z"
+   },
+   {
+    "title": "농업기계 임대료 50% 감면 곧 종료…울산시 \"15% 인하\"",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5bmpwaWFveml1QmZpTUVTUmZncDV5RFVWQlkyU3RWVGx6SDFPeVl3aWNkd2VJNkZpRlgycklkMjNjNFhPOUNxa0V5SHZmTGptdEpla2tNR0ZCTTBqcEJSedIBeEFVX3lxTE84NURZSE56NXo2ZGhsaGlnTGtOTUlxNnVOeG5OSmdVdms1MzdyTWR2MVJXcjFGRmJPYnRtNzdfSExnZWkwa3U2M0dVVkxsWEIySXVHXzhiZmVrUEg2YkUybXB3WlZzbzZMeW5YN3RDbmxzZWxFWGNYeA?oc=5",
+    "source": "뉴시스",
+    "outlets": 1,
+    "time": "2026-12-25T00:00:00.000Z"
    },
    {
     "title": "김상욱 울산시장 '필리핀 성매매 의혹' 경찰 불송치",
@@ -736,13 +745,6 @@
     "source": "KBS 뉴스",
     "outlets": 1,
     "time": "2026-12-22T23:08:00.000Z"
-   },
-   {
-    "title": "힐스테이트 울산역리버포레 436가구 분양…부산·경남도 1순위",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KU010dV96VmhMZ0pXSzFmUUtYWmRfdlhIaS1iOEZEdE1tMzhNSGxuYlpONGtyeDJCR2o2VnItLS1GZnl5ZkcwQUtqYlIwaUQ4dHfSAVNBVV95cUxQb3dKN2VVblk1a2JlMFhLWTQ2SDl4bnRjTzBpa25rU24yeWtoN2xwY2VzeE91bEFGbGt6dWl3WGhjTnhQUWJQazd6aUdYT09EUUhLVQ?oc=5",
-    "source": "서울경제",
-    "outlets": 1,
-    "time": "2026-12-22T08:52:35.000Z"
    }
   ],
   "redev": {
